@@ -14177,7 +14177,7 @@
       "action_id": "US30303M1027-SYMBOL_CHANGE-2022-06-09-SYMBOL",
       "action_type": "SYMBOL_CHANGE",
       "dates": {
-        "announcement": "2022-06-09",
+        "announcement": "2022-05-31",
         "effective_date": "2022-06-09"
       },
       "status": "COMPLETED",
@@ -14472,7 +14472,7 @@
       "action_type": "REVERSE_SPLIT",
       "ratio": "1:8",
       "dates": {
-        "announcement": "2021-07-30",
+        "announcement": "2021-06-18",
         "ex_date": "2021-08-02",
         "record_date": "2021-07-30",
         "effective_date": "2021-08-02"
@@ -19286,8 +19286,8 @@
       "redistribution": "secondary-source"
     },
     {
-      "isin": "US4642878049",
-      "action_id": "US4642878049-DIVIDEND-2000-06-21-0.0300",
+      "isin": "US4642876555",
+      "action_id": "US4642876555-DIVIDEND-2000-06-21-0.0300",
       "action_type": "DIVIDEND",
       "amount": 0.03,
       "currency": "USD",
@@ -19310,8 +19310,8 @@
       "redistribution": "secondary-source"
     },
     {
-      "isin": "US4642878049",
-      "action_id": "US4642878049-DIVIDEND-2000-09-20-0.1780",
+      "isin": "US4642876555",
+      "action_id": "US4642876555-DIVIDEND-2000-09-20-0.1780",
       "action_type": "DIVIDEND",
       "amount": 0.178,
       "currency": "USD",
@@ -19334,8 +19334,8 @@
       "redistribution": "secondary-source"
     },
     {
-      "isin": "US4642878049",
-      "action_id": "US4642878049-DIVIDEND-2000-12-13-0.2170",
+      "isin": "US4642876555",
+      "action_id": "US4642876555-DIVIDEND-2000-12-13-0.2170",
       "action_type": "DIVIDEND",
       "amount": 0.217,
       "currency": "USD",
@@ -19358,8 +19358,8 @@
       "redistribution": "secondary-source"
     },
     {
-      "isin": "US4642878049",
-      "action_id": "US4642878049-DIVIDEND-2001-03-09-0.0970",
+      "isin": "US4642876555",
+      "action_id": "US4642876555-DIVIDEND-2001-03-09-0.0970",
       "action_type": "DIVIDEND",
       "amount": 0.097,
       "currency": "USD",
@@ -19382,8 +19382,8 @@
       "redistribution": "secondary-source"
     },
     {
-      "isin": "US4642878049",
-      "action_id": "US4642878049-DIVIDEND-2001-06-08-0.1420",
+      "isin": "US4642876555",
+      "action_id": "US4642876555-DIVIDEND-2001-06-08-0.1420",
       "action_type": "DIVIDEND",
       "amount": 0.142,
       "currency": "USD",
@@ -19406,8 +19406,8 @@
       "redistribution": "secondary-source"
     },
     {
-      "isin": "US4642878049",
-      "action_id": "US4642878049-DIVIDEND-2001-10-01-0.1470",
+      "isin": "US4642876555",
+      "action_id": "US4642876555-DIVIDEND-2001-10-01-0.1470",
       "action_type": "DIVIDEND",
       "amount": 0.147,
       "currency": "USD",
@@ -19430,8 +19430,8 @@
       "redistribution": "secondary-source"
     },
     {
-      "isin": "US4642878049",
-      "action_id": "US4642878049-DIVIDEND-2001-12-14-0.1350",
+      "isin": "US4642876555",
+      "action_id": "US4642876555-DIVIDEND-2001-12-14-0.1350",
       "action_type": "DIVIDEND",
       "amount": 0.135,
       "currency": "USD",
@@ -19454,8 +19454,8 @@
       "redistribution": "secondary-source"
     },
     {
-      "isin": "US4642878049",
-      "action_id": "US4642878049-DIVIDEND-2002-03-08-0.0575",
+      "isin": "US4642876555",
+      "action_id": "US4642876555-DIVIDEND-2002-03-08-0.0575",
       "action_type": "DIVIDEND",
       "amount": 0.0575,
       "currency": "USD",
@@ -19478,8 +19478,8 @@
       "redistribution": "secondary-source"
     },
     {
-      "isin": "US4642878049",
-      "action_id": "US4642878049-DIVIDEND-2002-06-14-0.1205",
+      "isin": "US4642876555",
+      "action_id": "US4642876555-DIVIDEND-2002-06-14-0.1205",
       "action_type": "DIVIDEND",
       "amount": 0.1205,
       "currency": "USD",
@@ -19502,8 +19502,8 @@
       "redistribution": "secondary-source"
     },
     {
-      "isin": "US4642878049",
-      "action_id": "US4642878049-DIVIDEND-2002-09-13-0.1280",
+      "isin": "US4642876555",
+      "action_id": "US4642876555-DIVIDEND-2002-09-13-0.1280",
       "action_type": "DIVIDEND",
       "amount": 0.128,
       "currency": "USD",
@@ -19526,8 +19526,8 @@
       "redistribution": "secondary-source"
     },
     {
-      "isin": "US4642878049",
-      "action_id": "US4642878049-DIVIDEND-2002-12-13-0.1900",
+      "isin": "US4642876555",
+      "action_id": "US4642876555-DIVIDEND-2002-12-13-0.1900",
       "action_type": "DIVIDEND",
       "amount": 0.19,
       "currency": "USD",
@@ -19550,8 +19550,8 @@
       "redistribution": "secondary-source"
     },
     {
-      "isin": "US4642878049",
-      "action_id": "US4642878049-DIVIDEND-2003-03-07-0.0800",
+      "isin": "US4642876555",
+      "action_id": "US4642876555-DIVIDEND-2003-03-07-0.0800",
       "action_type": "DIVIDEND",
       "amount": 0.08,
       "currency": "USD",
@@ -19574,8 +19574,8 @@
       "redistribution": "secondary-source"
     },
     {
-      "isin": "US4642878049",
-      "action_id": "US4642878049-DIVIDEND-2003-06-13-0.0750",
+      "isin": "US4642876555",
+      "action_id": "US4642876555-DIVIDEND-2003-06-13-0.0750",
       "action_type": "DIVIDEND",
       "amount": 0.075,
       "currency": "USD",
@@ -19598,8 +19598,8 @@
       "redistribution": "secondary-source"
     },
     {
-      "isin": "US4642878049",
-      "action_id": "US4642878049-DIVIDEND-2003-09-12-0.1185",
+      "isin": "US4642876555",
+      "action_id": "US4642876555-DIVIDEND-2003-09-12-0.1185",
       "action_type": "DIVIDEND",
       "amount": 0.1185,
       "currency": "USD",
@@ -19622,8 +19622,8 @@
       "redistribution": "secondary-source"
     },
     {
-      "isin": "US4642878049",
-      "action_id": "US4642878049-DIVIDEND-2003-12-12-0.1875",
+      "isin": "US4642876555",
+      "action_id": "US4642876555-DIVIDEND-2003-12-12-0.1875",
       "action_type": "DIVIDEND",
       "amount": 0.1875,
       "currency": "USD",
@@ -19646,8 +19646,8 @@
       "redistribution": "secondary-source"
     },
     {
-      "isin": "US4642878049",
-      "action_id": "US4642878049-DIVIDEND-2003-12-16-0.1150",
+      "isin": "US4642876555",
+      "action_id": "US4642876555-DIVIDEND-2003-12-16-0.1150",
       "action_type": "DIVIDEND",
       "amount": 0.115,
       "currency": "USD",
@@ -19670,8 +19670,8 @@
       "redistribution": "secondary-source"
     },
     {
-      "isin": "US4642878049",
-      "action_id": "US4642878049-DIVIDEND-2004-03-26-0.1045",
+      "isin": "US4642876555",
+      "action_id": "US4642876555-DIVIDEND-2004-03-26-0.1045",
       "action_type": "DIVIDEND",
       "amount": 0.1045,
       "currency": "USD",
@@ -19694,8 +19694,8 @@
       "redistribution": "secondary-source"
     },
     {
-      "isin": "US4642878049",
-      "action_id": "US4642878049-DIVIDEND-2004-06-25-0.1525",
+      "isin": "US4642876555",
+      "action_id": "US4642876555-DIVIDEND-2004-06-25-0.1525",
       "action_type": "DIVIDEND",
       "amount": 0.1525,
       "currency": "USD",
@@ -19718,8 +19718,8 @@
       "redistribution": "secondary-source"
     },
     {
-      "isin": "US4642878049",
-      "action_id": "US4642878049-DIVIDEND-2004-09-24-0.1325",
+      "isin": "US4642876555",
+      "action_id": "US4642876555-DIVIDEND-2004-09-24-0.1325",
       "action_type": "DIVIDEND",
       "amount": 0.1325,
       "currency": "USD",
@@ -19742,8 +19742,8 @@
       "redistribution": "secondary-source"
     },
     {
-      "isin": "US4642878049",
-      "action_id": "US4642878049-DIVIDEND-2004-12-23-0.2055",
+      "isin": "US4642876555",
+      "action_id": "US4642876555-DIVIDEND-2004-12-23-0.2055",
       "action_type": "DIVIDEND",
       "amount": 0.2055,
       "currency": "USD",
@@ -19766,8 +19766,8 @@
       "redistribution": "secondary-source"
     },
     {
-      "isin": "US4642878049",
-      "action_id": "US4642878049-DIVIDEND-2005-03-24-0.2740",
+      "isin": "US4642876555",
+      "action_id": "US4642876555-DIVIDEND-2005-03-24-0.2740",
       "action_type": "DIVIDEND",
       "amount": 0.274,
       "currency": "USD",
@@ -19790,8 +19790,8 @@
       "redistribution": "secondary-source"
     },
     {
-      "isin": "US4642878049",
-      "action_id": "US4642878049-SPLIT-2005-06-09-2-1",
+      "isin": "US4642876555",
+      "action_id": "US4642876555-SPLIT-2005-06-09-2-1",
       "action_type": "SPLIT",
       "ratio": "2:1",
       "dates": {
@@ -19812,8 +19812,8 @@
       "redistribution": "secondary-source"
     },
     {
-      "isin": "US4642878049",
-      "action_id": "US4642878049-DIVIDEND-2005-06-20-0.1460",
+      "isin": "US4642876555",
+      "action_id": "US4642876555-DIVIDEND-2005-06-20-0.1460",
       "action_type": "DIVIDEND",
       "amount": 0.146,
       "currency": "USD",
@@ -19836,8 +19836,8 @@
       "redistribution": "secondary-source"
     },
     {
-      "isin": "US4642878049",
-      "action_id": "US4642878049-DIVIDEND-2005-09-23-0.1980",
+      "isin": "US4642876555",
+      "action_id": "US4642876555-DIVIDEND-2005-09-23-0.1980",
       "action_type": "DIVIDEND",
       "amount": 0.198,
       "currency": "USD",
@@ -19860,8 +19860,8 @@
       "redistribution": "secondary-source"
     },
     {
-      "isin": "US4642878049",
-      "action_id": "US4642878049-DIVIDEND-2005-12-22-0.2610",
+      "isin": "US4642876555",
+      "action_id": "US4642876555-DIVIDEND-2005-12-22-0.2610",
       "action_type": "DIVIDEND",
       "amount": 0.261,
       "currency": "USD",
@@ -19884,8 +19884,8 @@
       "redistribution": "secondary-source"
     },
     {
-      "isin": "US4642878049",
-      "action_id": "US4642878049-DIVIDEND-2006-03-24-0.1690",
+      "isin": "US4642876555",
+      "action_id": "US4642876555-DIVIDEND-2006-03-24-0.1690",
       "action_type": "DIVIDEND",
       "amount": 0.169,
       "currency": "USD",
@@ -19908,8 +19908,8 @@
       "redistribution": "secondary-source"
     },
     {
-      "isin": "US4642878049",
-      "action_id": "US4642878049-DIVIDEND-2006-06-22-0.1050",
+      "isin": "US4642876555",
+      "action_id": "US4642876555-DIVIDEND-2006-06-22-0.1050",
       "action_type": "DIVIDEND",
       "amount": 0.105,
       "currency": "USD",
@@ -19932,8 +19932,8 @@
       "redistribution": "secondary-source"
     },
     {
-      "isin": "US4642878049",
-      "action_id": "US4642878049-DIVIDEND-2006-09-26-0.2310",
+      "isin": "US4642876555",
+      "action_id": "US4642876555-DIVIDEND-2006-09-26-0.2310",
       "action_type": "DIVIDEND",
       "amount": 0.231,
       "currency": "USD",
@@ -19956,8 +19956,8 @@
       "redistribution": "secondary-source"
     },
     {
-      "isin": "US4642878049",
-      "action_id": "US4642878049-DIVIDEND-2006-12-20-0.3290",
+      "isin": "US4642876555",
+      "action_id": "US4642876555-DIVIDEND-2006-12-20-0.3290",
       "action_type": "DIVIDEND",
       "amount": 0.329,
       "currency": "USD",
@@ -19980,8 +19980,8 @@
       "redistribution": "secondary-source"
     },
     {
-      "isin": "US4642878049",
-      "action_id": "US4642878049-DIVIDEND-2007-03-23-0.1540",
+      "isin": "US4642876555",
+      "action_id": "US4642876555-DIVIDEND-2007-03-23-0.1540",
       "action_type": "DIVIDEND",
       "amount": 0.154,
       "currency": "USD",
@@ -20004,8 +20004,8 @@
       "redistribution": "secondary-source"
     },
     {
-      "isin": "US4642878049",
-      "action_id": "US4642878049-DIVIDEND-2007-06-28-0.1590",
+      "isin": "US4642876555",
+      "action_id": "US4642876555-DIVIDEND-2007-06-28-0.1590",
       "action_type": "DIVIDEND",
       "amount": 0.159,
       "currency": "USD",
@@ -20028,8 +20028,8 @@
       "redistribution": "secondary-source"
     },
     {
-      "isin": "US4642878049",
-      "action_id": "US4642878049-DIVIDEND-2007-09-25-0.1950",
+      "isin": "US4642876555",
+      "action_id": "US4642876555-DIVIDEND-2007-09-25-0.1950",
       "action_type": "DIVIDEND",
       "amount": 0.195,
       "currency": "USD",
@@ -20052,8 +20052,8 @@
       "redistribution": "secondary-source"
     },
     {
-      "isin": "US4642878049",
-      "action_id": "US4642878049-DIVIDEND-2007-12-27-0.2670",
+      "isin": "US4642876555",
+      "action_id": "US4642876555-DIVIDEND-2007-12-27-0.2670",
       "action_type": "DIVIDEND",
       "amount": 0.267,
       "currency": "USD",
@@ -20076,8 +20076,8 @@
       "redistribution": "secondary-source"
     },
     {
-      "isin": "US4642878049",
-      "action_id": "US4642878049-DIVIDEND-2008-03-24-0.1100",
+      "isin": "US4642876555",
+      "action_id": "US4642876555-DIVIDEND-2008-03-24-0.1100",
       "action_type": "DIVIDEND",
       "amount": 0.11,
       "currency": "USD",
@@ -20100,8 +20100,8 @@
       "redistribution": "secondary-source"
     },
     {
-      "isin": "US4642878049",
-      "action_id": "US4642878049-DIVIDEND-2008-07-02-0.2570",
+      "isin": "US4642876555",
+      "action_id": "US4642876555-DIVIDEND-2008-07-02-0.2570",
       "action_type": "DIVIDEND",
       "amount": 0.257,
       "currency": "USD",
@@ -20124,8 +20124,8 @@
       "redistribution": "secondary-source"
     },
     {
-      "isin": "US4642878049",
-      "action_id": "US4642878049-DIVIDEND-2008-09-24-0.1500",
+      "isin": "US4642876555",
+      "action_id": "US4642876555-DIVIDEND-2008-09-24-0.1500",
       "action_type": "DIVIDEND",
       "amount": 0.15,
       "currency": "USD",
@@ -20148,8 +20148,8 @@
       "redistribution": "secondary-source"
     },
     {
-      "isin": "US4642878049",
-      "action_id": "US4642878049-DIVIDEND-2008-12-23-0.3610",
+      "isin": "US4642876555",
+      "action_id": "US4642876555-DIVIDEND-2008-12-23-0.3610",
       "action_type": "DIVIDEND",
       "amount": 0.361,
       "currency": "USD",
@@ -20172,8 +20172,8 @@
       "redistribution": "secondary-source"
     },
     {
-      "isin": "US4642878049",
-      "action_id": "US4642878049-DIVIDEND-2009-03-24-0.1410",
+      "isin": "US4642876555",
+      "action_id": "US4642876555-DIVIDEND-2009-03-24-0.1410",
       "action_type": "DIVIDEND",
       "amount": 0.141,
       "currency": "USD",
@@ -20196,8 +20196,8 @@
       "redistribution": "secondary-source"
     },
     {
-      "isin": "US4642878049",
-      "action_id": "US4642878049-DIVIDEND-2009-07-02-0.1810",
+      "isin": "US4642876555",
+      "action_id": "US4642876555-DIVIDEND-2009-07-02-0.1810",
       "action_type": "DIVIDEND",
       "amount": 0.181,
       "currency": "USD",
@@ -20220,8 +20220,8 @@
       "redistribution": "secondary-source"
     },
     {
-      "isin": "US4642878049",
-      "action_id": "US4642878049-DIVIDEND-2009-09-22-0.1450",
+      "isin": "US4642876555",
+      "action_id": "US4642876555-DIVIDEND-2009-09-22-0.1450",
       "action_type": "DIVIDEND",
       "amount": 0.145,
       "currency": "USD",
@@ -20244,8 +20244,8 @@
       "redistribution": "secondary-source"
     },
     {
-      "isin": "US4642878049",
-      "action_id": "US4642878049-DIVIDEND-2009-12-23-0.2530",
+      "isin": "US4642876555",
+      "action_id": "US4642876555-DIVIDEND-2009-12-23-0.2530",
       "action_type": "DIVIDEND",
       "amount": 0.253,
       "currency": "USD",
@@ -20268,8 +20268,8 @@
       "redistribution": "secondary-source"
     },
     {
-      "isin": "US4642878049",
-      "action_id": "US4642878049-DIVIDEND-2010-03-24-0.1720",
+      "isin": "US4642876555",
+      "action_id": "US4642876555-DIVIDEND-2010-03-24-0.1720",
       "action_type": "DIVIDEND",
       "amount": 0.172,
       "currency": "USD",
@@ -20292,8 +20292,8 @@
       "redistribution": "secondary-source"
     },
     {
-      "isin": "US4642878049",
-      "action_id": "US4642878049-DIVIDEND-2010-07-02-0.1990",
+      "isin": "US4642876555",
+      "action_id": "US4642876555-DIVIDEND-2010-07-02-0.1990",
       "action_type": "DIVIDEND",
       "amount": 0.199,
       "currency": "USD",
@@ -20316,8 +20316,8 @@
       "redistribution": "secondary-source"
     },
     {
-      "isin": "US4642878049",
-      "action_id": "US4642878049-DIVIDEND-2010-09-23-0.1650",
+      "isin": "US4642876555",
+      "action_id": "US4642876555-DIVIDEND-2010-09-23-0.1650",
       "action_type": "DIVIDEND",
       "amount": 0.165,
       "currency": "USD",
@@ -20340,8 +20340,8 @@
       "redistribution": "secondary-source"
     },
     {
-      "isin": "US4642878049",
-      "action_id": "US4642878049-DIVIDEND-2010-12-22-0.3570",
+      "isin": "US4642876555",
+      "action_id": "US4642876555-DIVIDEND-2010-12-22-0.3570",
       "action_type": "DIVIDEND",
       "amount": 0.357,
       "currency": "USD",
@@ -20364,8 +20364,8 @@
       "redistribution": "secondary-source"
     },
     {
-      "isin": "US4642878049",
-      "action_id": "US4642878049-DIVIDEND-2011-03-24-0.1690",
+      "isin": "US4642876555",
+      "action_id": "US4642876555-DIVIDEND-2011-03-24-0.1690",
       "action_type": "DIVIDEND",
       "amount": 0.169,
       "currency": "USD",
@@ -20388,8 +20388,8 @@
       "redistribution": "secondary-source"
     },
     {
-      "isin": "US4642878049",
-      "action_id": "US4642878049-DIVIDEND-2011-07-05-0.2520",
+      "isin": "US4642876555",
+      "action_id": "US4642876555-DIVIDEND-2011-07-05-0.2520",
       "action_type": "DIVIDEND",
       "amount": 0.252,
       "currency": "USD",
@@ -20412,8 +20412,8 @@
       "redistribution": "secondary-source"
     },
     {
-      "isin": "US4642878049",
-      "action_id": "US4642878049-DIVIDEND-2011-09-23-0.2500",
+      "isin": "US4642876555",
+      "action_id": "US4642876555-DIVIDEND-2011-09-23-0.2500",
       "action_type": "DIVIDEND",
       "amount": 0.25,
       "currency": "USD",
@@ -20436,8 +20436,8 @@
       "redistribution": "secondary-source"
     },
     {
-      "isin": "US4642878049",
-      "action_id": "US4642878049-DIVIDEND-2011-12-22-0.3600",
+      "isin": "US4642876555",
+      "action_id": "US4642876555-DIVIDEND-2011-12-22-0.3600",
       "action_type": "DIVIDEND",
       "amount": 0.36,
       "currency": "USD",
@@ -20460,8 +20460,8 @@
       "redistribution": "secondary-source"
     },
     {
-      "isin": "US4642878049",
-      "action_id": "US4642878049-DIVIDEND-2012-03-23-0.2510",
+      "isin": "US4642876555",
+      "action_id": "US4642876555-DIVIDEND-2012-03-23-0.2510",
       "action_type": "DIVIDEND",
       "amount": 0.251,
       "currency": "USD",
@@ -20484,8 +20484,8 @@
       "redistribution": "secondary-source"
     },
     {
-      "isin": "US4642878049",
-      "action_id": "US4642878049-DIVIDEND-2012-06-26-0.3770",
+      "isin": "US4642876555",
+      "action_id": "US4642876555-DIVIDEND-2012-06-26-0.3770",
       "action_type": "DIVIDEND",
       "amount": 0.377,
       "currency": "USD",
@@ -20508,8 +20508,8 @@
       "redistribution": "secondary-source"
     },
     {
-      "isin": "US4642878049",
-      "action_id": "US4642878049-DIVIDEND-2012-09-24-0.3320",
+      "isin": "US4642876555",
+      "action_id": "US4642876555-DIVIDEND-2012-09-24-0.3320",
       "action_type": "DIVIDEND",
       "amount": 0.332,
       "currency": "USD",
@@ -20532,8 +20532,8 @@
       "redistribution": "secondary-source"
     },
     {
-      "isin": "US4642878049",
-      "action_id": "US4642878049-DIVIDEND-2012-12-19-0.7270",
+      "isin": "US4642876555",
+      "action_id": "US4642876555-DIVIDEND-2012-12-19-0.7270",
       "action_type": "DIVIDEND",
       "amount": 0.727,
       "currency": "USD",
@@ -20556,8 +20556,8 @@
       "redistribution": "secondary-source"
     },
     {
-      "isin": "US4642878049",
-      "action_id": "US4642878049-DIVIDEND-2013-03-25-0.2640",
+      "isin": "US4642876555",
+      "action_id": "US4642876555-DIVIDEND-2013-03-25-0.2640",
       "action_type": "DIVIDEND",
       "amount": 0.264,
       "currency": "USD",
@@ -20580,8 +20580,8 @@
       "redistribution": "secondary-source"
     },
     {
-      "isin": "US4642878049",
-      "action_id": "US4642878049-DIVIDEND-2013-07-02-0.4300",
+      "isin": "US4642876555",
+      "action_id": "US4642876555-DIVIDEND-2013-07-02-0.4300",
       "action_type": "DIVIDEND",
       "amount": 0.43,
       "currency": "USD",
@@ -20604,8 +20604,8 @@
       "redistribution": "secondary-source"
     },
     {
-      "isin": "US4642878049",
-      "action_id": "US4642878049-DIVIDEND-2013-09-24-0.2830",
+      "isin": "US4642876555",
+      "action_id": "US4642876555-DIVIDEND-2013-09-24-0.2830",
       "action_type": "DIVIDEND",
       "amount": 0.283,
       "currency": "USD",
@@ -20628,8 +20628,8 @@
       "redistribution": "secondary-source"
     },
     {
-      "isin": "US4642878049",
-      "action_id": "US4642878049-DIVIDEND-2013-12-23-0.4370",
+      "isin": "US4642876555",
+      "action_id": "US4642876555-DIVIDEND-2013-12-23-0.4370",
       "action_type": "DIVIDEND",
       "amount": 0.437,
       "currency": "USD",
@@ -20652,8 +20652,8 @@
       "redistribution": "secondary-source"
     },
     {
-      "isin": "US4642878049",
-      "action_id": "US4642878049-DIVIDEND-2014-03-25-0.3020",
+      "isin": "US4642876555",
+      "action_id": "US4642876555-DIVIDEND-2014-03-25-0.3020",
       "action_type": "DIVIDEND",
       "amount": 0.302,
       "currency": "USD",
@@ -20676,8 +20676,8 @@
       "redistribution": "secondary-source"
     },
     {
-      "isin": "US4642878049",
-      "action_id": "US4642878049-DIVIDEND-2014-07-02-0.4590",
+      "isin": "US4642876555",
+      "action_id": "US4642876555-DIVIDEND-2014-07-02-0.4590",
       "action_type": "DIVIDEND",
       "amount": 0.459,
       "currency": "USD",
@@ -20700,8 +20700,8 @@
       "redistribution": "secondary-source"
     },
     {
-      "isin": "US4642878049",
-      "action_id": "US4642878049-DIVIDEND-2014-09-24-0.3050",
+      "isin": "US4642876555",
+      "action_id": "US4642876555-DIVIDEND-2014-09-24-0.3050",
       "action_type": "DIVIDEND",
       "amount": 0.305,
       "currency": "USD",
@@ -20724,8 +20724,8 @@
       "redistribution": "secondary-source"
     },
     {
-      "isin": "US4642878049",
-      "action_id": "US4642878049-DIVIDEND-2014-12-24-0.4450",
+      "isin": "US4642876555",
+      "action_id": "US4642876555-DIVIDEND-2014-12-24-0.4450",
       "action_type": "DIVIDEND",
       "amount": 0.445,
       "currency": "USD",
@@ -20748,8 +20748,8 @@
       "redistribution": "secondary-source"
     },
     {
-      "isin": "US4642878049",
-      "action_id": "US4642878049-DIVIDEND-2015-03-25-0.3830",
+      "isin": "US4642876555",
+      "action_id": "US4642876555-DIVIDEND-2015-03-25-0.3830",
       "action_type": "DIVIDEND",
       "amount": 0.383,
       "currency": "USD",
@@ -20772,8 +20772,8 @@
       "redistribution": "secondary-source"
     },
     {
-      "isin": "US4642878049",
-      "action_id": "US4642878049-DIVIDEND-2015-07-02-0.5290",
+      "isin": "US4642876555",
+      "action_id": "US4642876555-DIVIDEND-2015-07-02-0.5290",
       "action_type": "DIVIDEND",
       "amount": 0.529,
       "currency": "USD",
@@ -20796,8 +20796,8 @@
       "redistribution": "secondary-source"
     },
     {
-      "isin": "US4642878049",
-      "action_id": "US4642878049-DIVIDEND-2015-09-25-0.3240",
+      "isin": "US4642876555",
+      "action_id": "US4642876555-DIVIDEND-2015-09-25-0.3240",
       "action_type": "DIVIDEND",
       "amount": 0.324,
       "currency": "USD",
@@ -20820,8 +20820,8 @@
       "redistribution": "secondary-source"
     },
     {
-      "isin": "US4642878049",
-      "action_id": "US4642878049-DIVIDEND-2015-12-24-0.4960",
+      "isin": "US4642876555",
+      "action_id": "US4642876555-DIVIDEND-2015-12-24-0.4960",
       "action_type": "DIVIDEND",
       "amount": 0.496,
       "currency": "USD",
@@ -20844,8 +20844,8 @@
       "redistribution": "secondary-source"
     },
     {
-      "isin": "US4642878049",
-      "action_id": "US4642878049-DIVIDEND-2016-03-23-0.3270",
+      "isin": "US4642876555",
+      "action_id": "US4642876555-DIVIDEND-2016-03-23-0.3270",
       "action_type": "DIVIDEND",
       "amount": 0.327,
       "currency": "USD",
@@ -20868,8 +20868,8 @@
       "redistribution": "secondary-source"
     },
     {
-      "isin": "US4642878049",
-      "action_id": "US4642878049-DIVIDEND-2016-07-06-0.6210",
+      "isin": "US4642876555",
+      "action_id": "US4642876555-DIVIDEND-2016-07-06-0.6210",
       "action_type": "DIVIDEND",
       "amount": 0.621,
       "currency": "USD",
@@ -20892,8 +20892,8 @@
       "redistribution": "secondary-source"
     },
     {
-      "isin": "US4642878049",
-      "action_id": "US4642878049-DIVIDEND-2016-09-26-0.3440",
+      "isin": "US4642876555",
+      "action_id": "US4642876555-DIVIDEND-2016-09-26-0.3440",
       "action_type": "DIVIDEND",
       "amount": 0.344,
       "currency": "USD",
@@ -20916,8 +20916,8 @@
       "redistribution": "secondary-source"
     },
     {
-      "isin": "US4642878049",
-      "action_id": "US4642878049-DIVIDEND-2016-12-22-0.5630",
+      "isin": "US4642876555",
+      "action_id": "US4642876555-DIVIDEND-2016-12-22-0.5630",
       "action_type": "DIVIDEND",
       "amount": 0.563,
       "currency": "USD",
@@ -20940,8 +20940,8 @@
       "redistribution": "secondary-source"
     },
     {
-      "isin": "US4642878049",
-      "action_id": "US4642878049-DIVIDEND-2017-03-24-0.3870",
+      "isin": "US4642876555",
+      "action_id": "US4642876555-DIVIDEND-2017-03-24-0.3870",
       "action_type": "DIVIDEND",
       "amount": 0.387,
       "currency": "USD",
@@ -20964,8 +20964,8 @@
       "redistribution": "secondary-source"
     },
     {
-      "isin": "US4642878049",
-      "action_id": "US4642878049-DIVIDEND-2017-07-06-0.6090",
+      "isin": "US4642876555",
+      "action_id": "US4642876555-DIVIDEND-2017-07-06-0.6090",
       "action_type": "DIVIDEND",
       "amount": 0.609,
       "currency": "USD",
@@ -20988,8 +20988,8 @@
       "redistribution": "secondary-source"
     },
     {
-      "isin": "US4642878049",
-      "action_id": "US4642878049-DIVIDEND-2017-09-26-0.3490",
+      "isin": "US4642876555",
+      "action_id": "US4642876555-DIVIDEND-2017-09-26-0.3490",
       "action_type": "DIVIDEND",
       "amount": 0.349,
       "currency": "USD",
@@ -21012,8 +21012,8 @@
       "redistribution": "secondary-source"
     },
     {
-      "isin": "US4642878049",
-      "action_id": "US4642878049-DIVIDEND-2017-12-21-0.5790",
+      "isin": "US4642876555",
+      "action_id": "US4642876555-DIVIDEND-2017-12-21-0.5790",
       "action_type": "DIVIDEND",
       "amount": 0.579,
       "currency": "USD",
@@ -21036,8 +21036,8 @@
       "redistribution": "secondary-source"
     },
     {
-      "isin": "US4642878049",
-      "action_id": "US4642878049-DIVIDEND-2018-03-22-0.3620",
+      "isin": "US4642876555",
+      "action_id": "US4642876555-DIVIDEND-2018-03-22-0.3620",
       "action_type": "DIVIDEND",
       "amount": 0.362,
       "currency": "USD",
@@ -21060,8 +21060,8 @@
       "redistribution": "secondary-source"
     },
     {
-      "isin": "US4642878049",
-      "action_id": "US4642878049-DIVIDEND-2018-07-03-0.5950",
+      "isin": "US4642876555",
+      "action_id": "US4642876555-DIVIDEND-2018-07-03-0.5950",
       "action_type": "DIVIDEND",
       "amount": 0.595,
       "currency": "USD",
@@ -21084,8 +21084,8 @@
       "redistribution": "secondary-source"
     },
     {
-      "isin": "US4642878049",
-      "action_id": "US4642878049-DIVIDEND-2018-09-26-0.4500",
+      "isin": "US4642876555",
+      "action_id": "US4642876555-DIVIDEND-2018-09-26-0.4500",
       "action_type": "DIVIDEND",
       "amount": 0.45,
       "currency": "USD",
@@ -21108,8 +21108,8 @@
       "redistribution": "secondary-source"
     },
     {
-      "isin": "US4642878049",
-      "action_id": "US4642878049-DIVIDEND-2018-12-17-0.4690",
+      "isin": "US4642876555",
+      "action_id": "US4642876555-DIVIDEND-2018-12-17-0.4690",
       "action_type": "DIVIDEND",
       "amount": 0.469,
       "currency": "USD",
@@ -21132,8 +21132,8 @@
       "redistribution": "secondary-source"
     },
     {
-      "isin": "US4642878049",
-      "action_id": "US4642878049-DIVIDEND-2019-03-20-0.4120",
+      "isin": "US4642876555",
+      "action_id": "US4642876555-DIVIDEND-2019-03-20-0.4120",
       "action_type": "DIVIDEND",
       "amount": 0.412,
       "currency": "USD",
@@ -21156,8 +21156,8 @@
       "redistribution": "secondary-source"
     },
     {
-      "isin": "US4642878049",
-      "action_id": "US4642878049-DIVIDEND-2019-06-17-0.5330",
+      "isin": "US4642876555",
+      "action_id": "US4642876555-DIVIDEND-2019-06-17-0.5330",
       "action_type": "DIVIDEND",
       "amount": 0.533,
       "currency": "USD",
@@ -21180,8 +21180,8 @@
       "redistribution": "secondary-source"
     },
     {
-      "isin": "US4642878049",
-      "action_id": "US4642878049-DIVIDEND-2019-09-24-0.5440",
+      "isin": "US4642876555",
+      "action_id": "US4642876555-DIVIDEND-2019-09-24-0.5440",
       "action_type": "DIVIDEND",
       "amount": 0.544,
       "currency": "USD",
@@ -21204,8 +21204,8 @@
       "redistribution": "secondary-source"
     },
     {
-      "isin": "US4642878049",
-      "action_id": "US4642878049-DIVIDEND-2019-12-16-0.5970",
+      "isin": "US4642876555",
+      "action_id": "US4642876555-DIVIDEND-2019-12-16-0.5970",
       "action_type": "DIVIDEND",
       "amount": 0.597,
       "currency": "USD",
@@ -21228,8 +21228,8 @@
       "redistribution": "secondary-source"
     },
     {
-      "isin": "US4642878049",
-      "action_id": "US4642878049-DIVIDEND-2020-03-25-0.4200",
+      "isin": "US4642876555",
+      "action_id": "US4642876555-DIVIDEND-2020-03-25-0.4200",
       "action_type": "DIVIDEND",
       "amount": 0.42,
       "currency": "USD",
@@ -21252,8 +21252,8 @@
       "redistribution": "secondary-source"
     },
     {
-      "isin": "US4642878049",
-      "action_id": "US4642878049-DIVIDEND-2020-06-15-0.4660",
+      "isin": "US4642876555",
+      "action_id": "US4642876555-DIVIDEND-2020-06-15-0.4660",
       "action_type": "DIVIDEND",
       "amount": 0.466,
       "currency": "USD",
@@ -21276,8 +21276,8 @@
       "redistribution": "secondary-source"
     },
     {
-      "isin": "US4642878049",
-      "action_id": "US4642878049-DIVIDEND-2020-09-23-0.5660",
+      "isin": "US4642876555",
+      "action_id": "US4642876555-DIVIDEND-2020-09-23-0.5660",
       "action_type": "DIVIDEND",
       "amount": 0.566,
       "currency": "USD",
@@ -21300,8 +21300,8 @@
       "redistribution": "secondary-source"
     },
     {
-      "isin": "US4642878049",
-      "action_id": "US4642878049-DIVIDEND-2020-12-14-0.5920",
+      "isin": "US4642876555",
+      "action_id": "US4642876555-DIVIDEND-2020-12-14-0.5920",
       "action_type": "DIVIDEND",
       "amount": 0.592,
       "currency": "USD",
@@ -21324,8 +21324,8 @@
       "redistribution": "secondary-source"
     },
     {
-      "isin": "US4642878049",
-      "action_id": "US4642878049-DIVIDEND-2021-03-25-0.3980",
+      "isin": "US4642876555",
+      "action_id": "US4642876555-DIVIDEND-2021-03-25-0.3980",
       "action_type": "DIVIDEND",
       "amount": 0.398,
       "currency": "USD",
@@ -21348,8 +21348,8 @@
       "redistribution": "secondary-source"
     },
     {
-      "isin": "US4642878049",
-      "action_id": "US4642878049-DIVIDEND-2021-06-10-0.3470",
+      "isin": "US4642876555",
+      "action_id": "US4642876555-DIVIDEND-2021-06-10-0.3470",
       "action_type": "DIVIDEND",
       "amount": 0.347,
       "currency": "USD",
@@ -21372,8 +21372,8 @@
       "redistribution": "secondary-source"
     },
     {
-      "isin": "US4642878049",
-      "action_id": "US4642878049-DIVIDEND-2021-09-24-0.6790",
+      "isin": "US4642876555",
+      "action_id": "US4642876555-DIVIDEND-2021-09-24-0.6790",
       "action_type": "DIVIDEND",
       "amount": 0.679,
       "currency": "USD",
@@ -21396,8 +21396,8 @@
       "redistribution": "secondary-source"
     },
     {
-      "isin": "US4642878049",
-      "action_id": "US4642878049-DIVIDEND-2021-12-13-0.6660",
+      "isin": "US4642876555",
+      "action_id": "US4642876555-DIVIDEND-2021-12-13-0.6660",
       "action_type": "DIVIDEND",
       "amount": 0.666,
       "currency": "USD",
@@ -21420,8 +21420,8 @@
       "redistribution": "secondary-source"
     },
     {
-      "isin": "US4642878049",
-      "action_id": "US4642878049-DIVIDEND-2022-03-24-0.4000",
+      "isin": "US4642876555",
+      "action_id": "US4642876555-DIVIDEND-2022-03-24-0.4000",
       "action_type": "DIVIDEND",
       "amount": 0.4,
       "currency": "USD",
@@ -21444,8 +21444,8 @@
       "redistribution": "secondary-source"
     },
     {
-      "isin": "US4642878049",
-      "action_id": "US4642878049-DIVIDEND-2022-06-09-0.4940",
+      "isin": "US4642876555",
+      "action_id": "US4642876555-DIVIDEND-2022-06-09-0.4940",
       "action_type": "DIVIDEND",
       "amount": 0.494,
       "currency": "USD",
@@ -21468,8 +21468,8 @@
       "redistribution": "secondary-source"
     },
     {
-      "isin": "US4642878049",
-      "action_id": "US4642878049-DIVIDEND-2022-09-26-0.8610",
+      "isin": "US4642876555",
+      "action_id": "US4642876555-DIVIDEND-2022-09-26-0.8610",
       "action_type": "DIVIDEND",
       "amount": 0.861,
       "currency": "USD",
@@ -21492,8 +21492,8 @@
       "redistribution": "secondary-source"
     },
     {
-      "isin": "US4642878049",
-      "action_id": "US4642878049-DIVIDEND-2022-12-13-0.8300",
+      "isin": "US4642876555",
+      "action_id": "US4642876555-DIVIDEND-2022-12-13-0.8300",
       "action_type": "DIVIDEND",
       "amount": 0.83,
       "currency": "USD",
@@ -21516,8 +21516,8 @@
       "redistribution": "secondary-source"
     },
     {
-      "isin": "US4642878049",
-      "action_id": "US4642878049-DIVIDEND-2023-03-23-0.6310",
+      "isin": "US4642876555",
+      "action_id": "US4642876555-DIVIDEND-2023-03-23-0.6310",
       "action_type": "DIVIDEND",
       "amount": 0.631,
       "currency": "USD",
@@ -21540,8 +21540,8 @@
       "redistribution": "secondary-source"
     },
     {
-      "isin": "US4642878049",
-      "action_id": "US4642878049-DIVIDEND-2023-06-07-0.5090",
+      "isin": "US4642876555",
+      "action_id": "US4642876555-DIVIDEND-2023-06-07-0.5090",
       "action_type": "DIVIDEND",
       "amount": 0.509,
       "currency": "USD",
@@ -21564,8 +21564,8 @@
       "redistribution": "secondary-source"
     },
     {
-      "isin": "US4642878049",
-      "action_id": "US4642878049-DIVIDEND-2023-09-26-0.8290",
+      "isin": "US4642876555",
+      "action_id": "US4642876555-DIVIDEND-2023-09-26-0.8290",
       "action_type": "DIVIDEND",
       "amount": 0.829,
       "currency": "USD",
@@ -21588,8 +21588,8 @@
       "redistribution": "secondary-source"
     },
     {
-      "isin": "US4642878049",
-      "action_id": "US4642878049-DIVIDEND-2023-12-20-0.7340",
+      "isin": "US4642876555",
+      "action_id": "US4642876555-DIVIDEND-2023-12-20-0.7340",
       "action_type": "DIVIDEND",
       "amount": 0.734,
       "currency": "USD",
@@ -21612,8 +21612,8 @@
       "redistribution": "secondary-source"
     },
     {
-      "isin": "US4642878049",
-      "action_id": "US4642878049-DIVIDEND-2024-03-21-0.5220",
+      "isin": "US4642876555",
+      "action_id": "US4642876555-DIVIDEND-2024-03-21-0.5220",
       "action_type": "DIVIDEND",
       "amount": 0.522,
       "currency": "USD",
@@ -21636,8 +21636,8 @@
       "redistribution": "secondary-source"
     },
     {
-      "isin": "US4642878049",
-      "action_id": "US4642878049-DIVIDEND-2024-06-11-0.5620",
+      "isin": "US4642876555",
+      "action_id": "US4642876555-DIVIDEND-2024-06-11-0.5620",
       "action_type": "DIVIDEND",
       "amount": 0.562,
       "currency": "USD",
@@ -21660,8 +21660,8 @@
       "redistribution": "secondary-source"
     },
     {
-      "isin": "US4642878049",
-      "action_id": "US4642878049-DIVIDEND-2024-09-25-0.7520",
+      "isin": "US4642876555",
+      "action_id": "US4642876555-DIVIDEND-2024-09-25-0.7520",
       "action_type": "DIVIDEND",
       "amount": 0.752,
       "currency": "USD",
@@ -21684,8 +21684,8 @@
       "redistribution": "secondary-source"
     },
     {
-      "isin": "US4642878049",
-      "action_id": "US4642878049-DIVIDEND-2024-12-17-0.6940",
+      "isin": "US4642876555",
+      "action_id": "US4642876555-DIVIDEND-2024-12-17-0.6940",
       "action_type": "DIVIDEND",
       "amount": 0.694,
       "currency": "USD",
@@ -21708,8 +21708,8 @@
       "redistribution": "secondary-source"
     },
     {
-      "isin": "US4642878049",
-      "action_id": "US4642878049-DIVIDEND-2025-03-18-0.4600",
+      "isin": "US4642876555",
+      "action_id": "US4642876555-DIVIDEND-2025-03-18-0.4600",
       "action_type": "DIVIDEND",
       "amount": 0.46,
       "currency": "USD",
@@ -21732,8 +21732,8 @@
       "redistribution": "secondary-source"
     },
     {
-      "isin": "US4642878049",
-      "action_id": "US4642878049-DIVIDEND-2025-06-16-0.5760",
+      "isin": "US4642876555",
+      "action_id": "US4642876555-DIVIDEND-2025-06-16-0.5760",
       "action_type": "DIVIDEND",
       "amount": 0.576,
       "currency": "USD",
@@ -21756,8 +21756,8 @@
       "redistribution": "secondary-source"
     },
     {
-      "isin": "US4642878049",
-      "action_id": "US4642878049-DIVIDEND-2025-09-16-0.6770",
+      "isin": "US4642876555",
+      "action_id": "US4642876555-DIVIDEND-2025-09-16-0.6770",
       "action_type": "DIVIDEND",
       "amount": 0.677,
       "currency": "USD",
@@ -21780,8 +21780,8 @@
       "redistribution": "secondary-source"
     },
     {
-      "isin": "US4642878049",
-      "action_id": "US4642878049-DIVIDEND-2025-12-16-0.8420",
+      "isin": "US4642876555",
+      "action_id": "US4642876555-DIVIDEND-2025-12-16-0.8420",
       "action_type": "DIVIDEND",
       "amount": 0.842,
       "currency": "USD",
@@ -21804,8 +21804,8 @@
       "redistribution": "secondary-source"
     },
     {
-      "isin": "US4642878049",
-      "action_id": "US4642878049-DIVIDEND-2026-03-17-0.4420",
+      "isin": "US4642876555",
+      "action_id": "US4642876555-DIVIDEND-2026-03-17-0.4420",
       "action_type": "DIVIDEND",
       "amount": 0.442,
       "currency": "USD",
@@ -21828,8 +21828,8 @@
       "redistribution": "secondary-source"
     },
     {
-      "isin": "US4642878049",
-      "action_id": "US4642878049-DIVIDEND-2026-06-15-0.6950",
+      "isin": "US4642876555",
+      "action_id": "US4642876555-DIVIDEND-2026-06-15-0.6950",
       "action_type": "DIVIDEND",
       "amount": 0.695,
       "currency": "USD",
@@ -21852,8 +21852,8 @@
       "redistribution": "secondary-source"
     },
     {
-      "isin": "US4642878049",
-      "action_id": "US4642878049-DIVIDEND-2026-09-15-0.7500",
+      "isin": "US4642876555",
+      "action_id": "US4642876555-DIVIDEND-2026-09-15-0.7500",
       "action_type": "DIVIDEND",
       "amount": 0.75,
       "currency": "USD",
@@ -32675,7 +32675,7 @@
       "dates": {
         "announcement": "2024-05-22",
         "ex_date": "2024-06-10",
-        "record_date": "2024-06-07",
+        "record_date": "2024-06-06",
         "effective_date": "2024-06-10"
       },
       "status": "COMPLETED",

@@ -3,7 +3,7 @@
     "version": "1.3.0",
     "updated": "2026-08-26",
     "schema_version": "1.0.0",
-    "description": "Canonical ISO 4217 currency registry. Active ISO currencies, withdrawn ISO currencies, and commonly-used non-ISO currencies maintained as separate arrays. This file is the single source of truth — all wrappers, bindings, and downstream databases derive from this file.",
+    "description": "Canonical ISO 4217 currency registry. Active ISO currencies, withdrawn ISO currencies, and commonly-used non-ISO currencies maintained as separate arrays. This file is the single source of truth \u2014 all wrappers, bindings, and downstream databases derive from this file.",
     "project": "https://github.com/slimissa/iso4217",
     "license": "Apache-2.0"
   },
@@ -133,7 +133,7 @@
         "numeric": "978",
         "name": "Euro",
         "minor_units": 2,
-        "symbol": "€",
+        "symbol": "\u20ac",
         "entity": "European Union (Eurosystem)",
         "central_bank": "European Central Bank",
         "pegged_to": null,
@@ -261,7 +261,7 @@
           },
           {
             "code": "RE",
-            "name": "Réunion",
+            "name": "R\u00e9union",
             "relationship": "territory"
           },
           {
@@ -291,7 +291,7 @@
           },
           {
             "code": "BL",
-            "name": "Saint Barthélemy",
+            "name": "Saint Barth\u00e9lemy",
             "relationship": "territory"
           },
           {
@@ -316,7 +316,7 @@
         "numeric": "392",
         "name": "Japanese Yen",
         "minor_units": 0,
-        "symbol": "¥",
+        "symbol": "\u00a5",
         "entity": "Japan",
         "central_bank": "Bank of Japan",
         "pegged_to": null,
@@ -334,7 +334,7 @@
         "numeric": "826",
         "name": "Pound Sterling",
         "minor_units": 2,
-        "symbol": "£",
+        "symbol": "\u00a3",
         "entity": "United Kingdom",
         "central_bank": "Bank of England",
         "pegged_to": null,
@@ -410,7 +410,7 @@
         "numeric": "156",
         "name": "Chinese Yuan",
         "minor_units": 2,
-        "symbol": "¥",
+        "symbol": "\u00a5",
         "entity": "China",
         "central_bank": "People's Bank of China",
         "pegged_to": null,
@@ -645,7 +645,7 @@
         "peg_rate": 7.8,
         "peg_band_pct": 0.65,
         "is_independent": false,
-        "note": "Pegged to USD at HK$7.75–7.85 band.",
+        "note": "Pegged to USD at HK$7.75\u20137.85 band.",
         "countries": [
           {
             "code": "HK",
@@ -659,7 +659,7 @@
         "numeric": "410",
         "name": "South Korean Won",
         "minor_units": 0,
-        "symbol": "₩",
+        "symbol": "\u20a9",
         "entity": "South Korea",
         "central_bank": "Bank of Korea",
         "pegged_to": null,
@@ -677,7 +677,7 @@
         "numeric": "356",
         "name": "Indian Rupee",
         "minor_units": 2,
-        "symbol": "₹",
+        "symbol": "\u20b9",
         "entity": "India",
         "central_bank": "Reserve Bank of India",
         "pegged_to": null,
@@ -702,7 +702,7 @@
         "minor_units": 2,
         "symbol": "$",
         "entity": "Mexico",
-        "central_bank": "Banco de México",
+        "central_bank": "Banco de M\u00e9xico",
         "pegged_to": null,
         "is_independent": true,
         "countries": [
@@ -770,7 +770,7 @@
         "numeric": "949",
         "name": "Turkish Lira",
         "minor_units": 2,
-        "symbol": "₺",
+        "symbol": "\u20ba",
         "entity": "Turkey",
         "central_bank": "Central Bank of the Republic of Turkey",
         "pegged_to": null,
@@ -788,7 +788,7 @@
         "numeric": "643",
         "name": "Russian Ruble",
         "minor_units": 2,
-        "symbol": "₽",
+        "symbol": "\u20bd",
         "entity": "Russia",
         "central_bank": "Central Bank of the Russian Federation",
         "pegged_to": null,
@@ -806,7 +806,7 @@
         "numeric": "784",
         "name": "UAE Dirham",
         "minor_units": 2,
-        "symbol": "د.إ",
+        "symbol": "\u062f.\u0625",
         "entity": "United Arab Emirates",
         "central_bank": "Central Bank of the UAE",
         "pegged_to": "USD",
@@ -828,7 +828,7 @@
         "numeric": "682",
         "name": "Saudi Riyal",
         "minor_units": 2,
-        "symbol": "ر.س",
+        "symbol": "\u0631.\u0633",
         "entity": "Saudi Arabia",
         "central_bank": "Saudi Central Bank",
         "pegged_to": "USD",
@@ -850,7 +850,7 @@
         "numeric": "764",
         "name": "Thai Baht",
         "minor_units": 2,
-        "symbol": "฿",
+        "symbol": "\u0e3f",
         "entity": "Thailand",
         "central_bank": "Bank of Thailand",
         "pegged_to": null,
@@ -905,7 +905,7 @@
         "numeric": "608",
         "name": "Philippine Peso",
         "minor_units": 2,
-        "symbol": "₱",
+        "symbol": "\u20b1",
         "entity": "Philippines",
         "central_bank": "Bangko Sentral ng Pilipinas",
         "pegged_to": null,
@@ -941,7 +941,7 @@
         "numeric": "704",
         "name": "Vietnamese Dong",
         "minor_units": 0,
-        "symbol": "₫",
+        "symbol": "\u20ab",
         "entity": "Vietnam",
         "central_bank": "State Bank of Vietnam",
         "pegged_to": null,
@@ -959,7 +959,7 @@
         "numeric": "985",
         "name": "Polish Zloty",
         "minor_units": 2,
-        "symbol": "zł",
+        "symbol": "z\u0142",
         "entity": "Poland",
         "central_bank": "Narodowy Bank Polski",
         "pegged_to": null,
@@ -977,9 +977,9 @@
         "numeric": "203",
         "name": "Czech Koruna",
         "minor_units": 2,
-        "symbol": "Kč",
+        "symbol": "K\u010d",
         "entity": "Czech Republic",
-        "central_bank": "Česká národní banka",
+        "central_bank": "\u010cesk\u00e1 n\u00e1rodn\u00ed banka",
         "pegged_to": null,
         "is_independent": true,
         "countries": [
@@ -1015,7 +1015,7 @@
         "minor_units": 2,
         "symbol": "lei",
         "entity": "Romania",
-        "central_bank": "Banca Națională a României",
+        "central_bank": "Banca Na\u021bional\u0103 a Rom\u00e2niei",
         "pegged_to": null,
         "is_independent": true,
         "countries": [
@@ -1031,7 +1031,7 @@
         "numeric": "376",
         "name": "Israeli New Shekel",
         "minor_units": 2,
-        "symbol": "₪",
+        "symbol": "\u20aa",
         "entity": "Israel",
         "central_bank": "Bank of Israel",
         "pegged_to": null,
@@ -1074,7 +1074,7 @@
         "minor_units": 2,
         "symbol": "$",
         "entity": "Colombia",
-        "central_bank": "Banco de la República de Colombia",
+        "central_bank": "Banco de la Rep\u00fablica de Colombia",
         "pegged_to": null,
         "is_independent": true,
         "countries": [
@@ -1092,7 +1092,7 @@
         "minor_units": 2,
         "symbol": "$",
         "entity": "Argentina",
-        "central_bank": "Banco Central de la República Argentina",
+        "central_bank": "Banco Central de la Rep\u00fablica Argentina",
         "pegged_to": null,
         "is_independent": true,
         "countries": [
@@ -1110,7 +1110,7 @@
         "minor_units": 2,
         "symbol": "S/",
         "entity": "Peru",
-        "central_bank": "Banco Central de Reserva del Perú",
+        "central_bank": "Banco Central de Reserva del Per\u00fa",
         "pegged_to": null,
         "is_independent": true,
         "countries": [
@@ -1126,7 +1126,7 @@
         "numeric": "566",
         "name": "Nigerian Naira",
         "minor_units": 2,
-        "symbol": "₦",
+        "symbol": "\u20a6",
         "entity": "Nigeria",
         "central_bank": "Central Bank of Nigeria",
         "pegged_to": null,
@@ -1144,7 +1144,7 @@
         "numeric": "818",
         "name": "Egyptian Pound",
         "minor_units": 2,
-        "symbol": "E£",
+        "symbol": "E\u00a3",
         "entity": "Egypt",
         "central_bank": "Central Bank of Egypt",
         "pegged_to": null,
@@ -1180,7 +1180,7 @@
         "numeric": "936",
         "name": "Ghanaian Cedi",
         "minor_units": 2,
-        "symbol": "GH₵",
+        "symbol": "GH\u20b5",
         "entity": "Ghana",
         "central_bank": "Bank of Ghana",
         "pegged_to": null,
@@ -1198,7 +1198,7 @@
         "numeric": "504",
         "name": "Moroccan Dirham",
         "minor_units": 2,
-        "symbol": "د.م.",
+        "symbol": "\u062f.\u0645.",
         "entity": "Morocco",
         "central_bank": "Bank Al-Maghrib",
         "pegged_to": "EUR+USD basket",
@@ -1226,9 +1226,9 @@
         "numeric": "012",
         "name": "Algerian Dinar",
         "minor_units": 2,
-        "symbol": "د.ج",
+        "symbol": "\u062f.\u062c",
         "entity": "Algeria",
-        "central_bank": "Banque d'Algérie",
+        "central_bank": "Banque d'Alg\u00e9rie",
         "pegged_to": null,
         "is_independent": true,
         "countries": [
@@ -1244,7 +1244,7 @@
         "numeric": "788",
         "name": "Tunisian Dinar",
         "minor_units": 3,
-        "symbol": "د.ت",
+        "symbol": "\u062f.\u062a",
         "entity": "Tunisia",
         "central_bank": "Banque Centrale de Tunisie",
         "pegged_to": null,
@@ -1262,7 +1262,7 @@
         "numeric": "434",
         "name": "Libyan Dinar",
         "minor_units": 3,
-        "symbol": "ل.د",
+        "symbol": "\u0644.\u062f",
         "entity": "Libya",
         "central_bank": "Central Bank of Libya",
         "pegged_to": null,
@@ -1280,7 +1280,7 @@
         "numeric": "414",
         "name": "Kuwaiti Dinar",
         "minor_units": 3,
-        "symbol": "د.ك",
+        "symbol": "\u062f.\u0643",
         "entity": "Kuwait",
         "central_bank": "Central Bank of Kuwait",
         "pegged_to": "Currency basket",
@@ -1303,7 +1303,7 @@
         "numeric": "048",
         "name": "Bahraini Dinar",
         "minor_units": 3,
-        "symbol": "ب.د",
+        "symbol": "\u0628.\u062f",
         "entity": "Bahrain",
         "central_bank": "Central Bank of Bahrain",
         "pegged_to": "USD",
@@ -1325,7 +1325,7 @@
         "numeric": "512",
         "name": "Omani Rial",
         "minor_units": 3,
-        "symbol": "ر.ع.",
+        "symbol": "\u0631.\u0639.",
         "entity": "Oman",
         "central_bank": "Central Bank of Oman",
         "pegged_to": "USD",
@@ -1347,7 +1347,7 @@
         "numeric": "634",
         "name": "Qatari Riyal",
         "minor_units": 2,
-        "symbol": "ر.ق",
+        "symbol": "\u0631.\u0642",
         "entity": "Qatar",
         "central_bank": "Qatar Central Bank",
         "pegged_to": "USD",
@@ -1369,7 +1369,7 @@
         "numeric": "400",
         "name": "Jordanian Dinar",
         "minor_units": 3,
-        "symbol": "د.ا",
+        "symbol": "\u062f.\u0627",
         "entity": "Jordan",
         "central_bank": "Central Bank of Jordan",
         "pegged_to": "USD",
@@ -1391,7 +1391,7 @@
         "numeric": "422",
         "name": "Lebanese Pound",
         "minor_units": 2,
-        "symbol": "ل.ل",
+        "symbol": "\u0644.\u0644",
         "entity": "Lebanon",
         "central_bank": "Banque du Liban",
         "pegged_to": null,
@@ -1410,7 +1410,7 @@
         "numeric": "368",
         "name": "Iraqi Dinar",
         "minor_units": 3,
-        "symbol": "ع.د",
+        "symbol": "\u0639.\u062f",
         "entity": "Iraq",
         "central_bank": "Central Bank of Iraq",
         "pegged_to": null,
@@ -1428,7 +1428,7 @@
         "numeric": "586",
         "name": "Pakistani Rupee",
         "minor_units": 2,
-        "symbol": "₨",
+        "symbol": "\u20a8",
         "entity": "Pakistan",
         "central_bank": "State Bank of Pakistan",
         "pegged_to": null,
@@ -1446,7 +1446,7 @@
         "numeric": "050",
         "name": "Bangladeshi Taka",
         "minor_units": 2,
-        "symbol": "৳",
+        "symbol": "\u09f3",
         "entity": "Bangladesh",
         "central_bank": "Bangladesh Bank",
         "pegged_to": null,
@@ -1464,7 +1464,7 @@
         "numeric": "144",
         "name": "Sri Lankan Rupee",
         "minor_units": 2,
-        "symbol": "රු",
+        "symbol": "\u0dbb\u0dd4",
         "entity": "Sri Lanka",
         "central_bank": "Central Bank of Sri Lanka",
         "pegged_to": null,
@@ -1482,7 +1482,7 @@
         "numeric": "398",
         "name": "Kazakhstani Tenge",
         "minor_units": 2,
-        "symbol": "₸",
+        "symbol": "\u20b8",
         "entity": "Kazakhstan",
         "central_bank": "National Bank of Kazakhstan",
         "pegged_to": null,
@@ -1500,7 +1500,7 @@
         "numeric": "980",
         "name": "Ukrainian Hryvnia",
         "minor_units": 2,
-        "symbol": "₴",
+        "symbol": "\u20b4",
         "entity": "Ukraine",
         "central_bank": "National Bank of Ukraine",
         "pegged_to": null,
@@ -1518,7 +1518,7 @@
         "numeric": "188",
         "name": "Costa Rican Colon",
         "minor_units": 2,
-        "symbol": "₡",
+        "symbol": "\u20a1",
         "entity": "Costa Rica",
         "central_bank": "Banco Central de Costa Rica",
         "pegged_to": null,
@@ -1642,7 +1642,7 @@
         "minor_units": 2,
         "symbol": "COU",
         "entity": "Colombia",
-        "central_bank": "Banco de la República de Colombia",
+        "central_bank": "Banco de la Rep\u00fablica de Colombia",
         "pegged_to": null,
         "peg_type": null,
         "is_independent": true,
@@ -1653,7 +1653,7 @@
             "relationship": "issuing"
           }
         ],
-        "note": "Colombian indexation unit maintained by the Banco de la República. Not a circulating currency."
+        "note": "Colombian indexation unit maintained by the Banco de la Rep\u00fablica. Not a circulating currency."
       },
       {
         "code": "MXV",
@@ -1662,7 +1662,7 @@
         "minor_units": 2,
         "symbol": "MXV",
         "entity": "Mexico",
-        "central_bank": "Banco de México",
+        "central_bank": "Banco de M\u00e9xico",
         "pegged_to": null,
         "peg_type": null,
         "is_independent": true,
@@ -1673,7 +1673,7 @@
             "relationship": "issuing"
           }
         ],
-        "note": "Mexican Unidad de Inversion (UDI) — indexation unit maintained by Banco de México. Not a circulating currency."
+        "note": "Mexican Unidad de Inversion (UDI) \u2014 indexation unit maintained by Banco de M\u00e9xico. Not a circulating currency."
       },
       {
         "code": "USN",
@@ -1696,30 +1696,7 @@
             "relationship": "issuing"
           }
         ],
-        "note": "US Dollar (next day) — funds code for settlement purposes. Pegged 1:1 to USD. Not a separate currency."
-      },
-      {
-        "code": "USS",
-        "numeric": "998",
-        "name": "US Dollar (same day)",
-        "minor_units": 2,
-        "symbol": "USS",
-        "entity": "United States",
-        "central_bank": "Federal Reserve System",
-        "pegged_to": "USD",
-        "peg_type": "single",
-        "pegged_since": "1970-01-01",
-        "peg_rate": 1.0,
-        "peg_band_pct": 0.0,
-        "is_independent": false,
-        "countries": [
-          {
-            "code": "US",
-            "name": "United States",
-            "relationship": "issuing"
-          }
-        ],
-        "note": "US Dollar (same day) — funds code for settlement purposes. Pegged 1:1 to USD. Not a separate currency."
+        "note": "US Dollar (next day) \u2014 funds code for settlement purposes. Pegged 1:1 to USD. Not a separate currency."
       },
       {
         "code": "UYI",
@@ -1739,7 +1716,7 @@
             "relationship": "issuing"
           }
         ],
-        "note": "Uruguay Peso en Unidades Indexadas (UI) — indexation unit maintained by the Banco Central del Uruguay. Not a circulating currency."
+        "note": "Uruguay Peso en Unidades Indexadas (UI) \u2014 indexation unit maintained by the Banco Central del Uruguay. Not a circulating currency."
       },
       {
         "code": "UYW",
@@ -1759,12 +1736,12 @@
             "relationship": "issuing"
           }
         ],
-        "note": "Unidad Previsional — Uruguayan pension indexation unit. Not a circulating currency."
+        "note": "Unidad Previsional \u2014 Uruguayan pension indexation unit. Not a circulating currency."
       },
       {
         "code": "VED",
         "numeric": "926",
-        "name": "Venezuelan Digital Bolívar",
+        "name": "Venezuelan Digital Bol\u00edvar",
         "minor_units": 2,
         "symbol": "VED",
         "entity": "Venezuela",
@@ -1779,7 +1756,7 @@
             "relationship": "issuing"
           }
         ],
-        "note": "Venezuelan Digital Bolívar — digital representation of VES. ISO-listed as a separate code. Market usage varies; treat with caution."
+        "note": "Venezuelan Digital Bol\u00edvar \u2014 digital representation of VES. ISO-listed as a separate code. Market usage varies; treat with caution."
       },
       {
         "code": "XOF",
@@ -1808,7 +1785,7 @@
           },
           {
             "code": "CI",
-            "name": "Côte d'Ivoire",
+            "name": "C\u00f4te d'Ivoire",
             "relationship": "issuing"
           },
           {
@@ -1892,9 +1869,9 @@
         "numeric": "953",
         "name": "CFP Franc",
         "minor_units": 0,
-        "symbol": "₣",
+        "symbol": "\u20a3",
         "entity": "French Pacific Territories",
-        "central_bank": "Institut d'Émission d'Outre-Mer (IEOM)",
+        "central_bank": "Institut d'\u00c9mission d'Outre-Mer (IEOM)",
         "pegged_to": "EUR",
         "peg_type": "single",
         "pegged_since": "1999-01-01",
@@ -2178,7 +2155,7 @@
         "numeric": "807",
         "name": "Macedonian Denar",
         "minor_units": 2,
-        "symbol": "ден",
+        "symbol": "\u0434\u0435\u043d",
         "entity": "North Macedonia",
         "central_bank": "National Bank of the Republic of North Macedonia",
         "pegged_to": "EUR",
@@ -2201,7 +2178,7 @@
         "numeric": "941",
         "name": "Serbian Dinar",
         "minor_units": 2,
-        "symbol": "дин",
+        "symbol": "\u0434\u0438\u043d",
         "entity": "Serbia",
         "central_bank": "National Bank of Serbia",
         "pegged_to": null,
@@ -2220,7 +2197,7 @@
         "numeric": "051",
         "name": "Armenian Dram",
         "minor_units": 2,
-        "symbol": "֏",
+        "symbol": "\u058f",
         "entity": "Armenia",
         "central_bank": "Central Bank of Armenia",
         "pegged_to": null,
@@ -2239,7 +2216,7 @@
         "numeric": "944",
         "name": "Azerbaijani Manat",
         "minor_units": 2,
-        "symbol": "₼",
+        "symbol": "\u20bc",
         "entity": "Azerbaijan",
         "central_bank": "Central Bank of the Republic of Azerbaijan",
         "pegged_to": null,
@@ -2258,7 +2235,7 @@
         "numeric": "417",
         "name": "Kyrgyzstani Som",
         "minor_units": 2,
-        "symbol": "с",
+        "symbol": "\u0441",
         "entity": "Kyrgyzstan",
         "central_bank": "National Bank of the Kyrgyz Republic",
         "pegged_to": null,
@@ -2334,7 +2311,7 @@
         "numeric": "971",
         "name": "Afghan Afghani",
         "minor_units": 2,
-        "symbol": "؋",
+        "symbol": "\u060b",
         "entity": "Afghanistan",
         "central_bank": "Da Afghanistan Bank",
         "pegged_to": null,
@@ -2353,7 +2330,7 @@
         "numeric": "364",
         "name": "Iranian Rial",
         "minor_units": 2,
-        "symbol": "﷼",
+        "symbol": "\ufdfc",
         "entity": "Iran",
         "central_bank": "Central Bank of the Islamic Republic of Iran",
         "pegged_to": null,
@@ -2372,7 +2349,7 @@
         "numeric": "760",
         "name": "Syrian Pound",
         "minor_units": 2,
-        "symbol": "£S",
+        "symbol": "\u00a3S",
         "entity": "Syria",
         "central_bank": "Central Bank of Syria",
         "pegged_to": null,
@@ -2391,7 +2368,7 @@
         "numeric": "886",
         "name": "Yemeni Rial",
         "minor_units": 2,
-        "symbol": "﷼",
+        "symbol": "\ufdfc",
         "entity": "Yemen",
         "central_bank": "Central Bank of Yemen",
         "pegged_to": null,
@@ -2465,7 +2442,7 @@
       {
         "code": "NIO",
         "numeric": "558",
-        "name": "Nicaraguan Córdoba",
+        "name": "Nicaraguan C\u00f3rdoba",
         "minor_units": 2,
         "symbol": "C$",
         "entity": "Nicaragua",
@@ -2507,9 +2484,9 @@
       {
         "code": "PYG",
         "numeric": "600",
-        "name": "Paraguayan Guaraní",
+        "name": "Paraguayan Guaran\u00ed",
         "minor_units": 0,
-        "symbol": "₲",
+        "symbol": "\u20b2",
         "entity": "Paraguay",
         "central_bank": "Banco Central del Paraguay",
         "pegged_to": null,
@@ -2564,7 +2541,7 @@
       {
         "code": "VES",
         "numeric": "928",
-        "name": "Venezuelan Bolívar Soberano",
+        "name": "Venezuelan Bol\u00edvar Soberano",
         "minor_units": 2,
         "symbol": "Bs.S",
         "entity": "Venezuela",
@@ -2734,7 +2711,7 @@
         "minor_units": 2,
         "symbol": "MT",
         "entity": "Mozambique",
-        "central_bank": "Banco de Moçambique",
+        "central_bank": "Banco de Mo\u00e7ambique",
         "pegged_to": null,
         "peg_type": null,
         "is_independent": true,
@@ -2772,7 +2749,7 @@
         "minor_units": 0,
         "symbol": "FBu",
         "entity": "Burundi",
-        "central_bank": "Banque de la République du Burundi",
+        "central_bank": "Banque de la R\u00e9publique du Burundi",
         "pegged_to": null,
         "peg_type": null,
         "is_independent": true,
@@ -2934,7 +2911,7 @@
         "numeric": "480",
         "name": "Mauritian Rupee",
         "minor_units": 2,
-        "symbol": "₨",
+        "symbol": "\u20a8",
         "entity": "Mauritius",
         "central_bank": "Bank of Mauritius",
         "pegged_to": null,
@@ -2972,7 +2949,7 @@
         "numeric": "690",
         "name": "Seychellois Rupee",
         "minor_units": 2,
-        "symbol": "₨",
+        "symbol": "\u20a8",
         "entity": "Seychelles",
         "central_bank": "Central Bank of Seychelles",
         "pegged_to": null,
@@ -2991,7 +2968,7 @@
         "numeric": "938",
         "name": "Sudanese Pound",
         "minor_units": 2,
-        "symbol": "ج.س",
+        "symbol": "\u062c.\u0633",
         "entity": "Sudan",
         "central_bank": "Central Bank of Sudan",
         "pegged_to": null,
@@ -3048,7 +3025,7 @@
         "numeric": "728",
         "name": "South Sudanese Pound",
         "minor_units": 2,
-        "symbol": "SS£",
+        "symbol": "SS\u00a3",
         "entity": "South Sudan",
         "central_bank": "Bank of South Sudan",
         "pegged_to": null,
@@ -3065,11 +3042,11 @@
       {
         "code": "STN",
         "numeric": "930",
-        "name": "São Tomé and Príncipe Dobra",
+        "name": "S\u00e3o Tom\u00e9 and Pr\u00edncipe Dobra",
         "minor_units": 2,
         "symbol": "Db",
-        "entity": "São Tomé and Príncipe",
-        "central_bank": "Banco Central de São Tomé e Príncipe",
+        "entity": "S\u00e3o Tom\u00e9 and Pr\u00edncipe",
+        "central_bank": "Banco Central de S\u00e3o Tom\u00e9 e Pr\u00edncipe",
         "pegged_to": "EUR",
         "peg_type": "single",
         "pegged_since": "2010-01-01",
@@ -3079,7 +3056,7 @@
         "countries": [
           {
             "code": "ST",
-            "name": "São Tomé and Príncipe",
+            "name": "S\u00e3o Tom\u00e9 and Pr\u00edncipe",
             "relationship": "issuing"
           }
         ],
@@ -3172,7 +3149,7 @@
         "minor_units": 0,
         "symbol": "FG",
         "entity": "Guinea",
-        "central_bank": "Banque Centrale de la République de Guinée",
+        "central_bank": "Banque Centrale de la R\u00e9publique de Guin\u00e9e",
         "pegged_to": null,
         "peg_type": null,
         "is_independent": true,
@@ -3202,34 +3179,6 @@
             "relationship": "issuing"
           }
         ]
-      },
-      {
-        "code": "ANG",
-        "numeric": "532",
-        "name": "Netherlands Antillean Guilder",
-        "minor_units": 2,
-        "symbol": "ƒ",
-        "entity": "Curaçao and Sint Maarten",
-        "central_bank": "Centrale Bank van Curaçao en Sint Maarten",
-        "pegged_to": "USD",
-        "peg_type": "single",
-        "pegged_since": "1971-01-01",
-        "peg_rate": 1.79,
-        "peg_band_pct": 0.0,
-        "is_independent": false,
-        "countries": [
-          {
-            "code": "CW",
-            "name": "Curaçao",
-            "relationship": "issuing"
-          },
-          {
-            "code": "SX",
-            "name": "Sint Maarten",
-            "relationship": "issuing"
-          }
-        ],
-        "note": "Pegged to USD at 1.79 ANG per 1 USD since 1971. To be replaced by the Caribbean Guilder (XCG) — not yet active."
       },
       {
         "code": "AWG",
@@ -3301,29 +3250,6 @@
         "note": "Pegged 1:1 to INR since 1974. Indian rupee circulates alongside the ngultrum."
       },
       {
-        "code": "CUC",
-        "numeric": "931",
-        "name": "Cuban Convertible Peso",
-        "minor_units": 2,
-        "symbol": "CUC$",
-        "entity": "Cuba",
-        "central_bank": "Banco Central de Cuba",
-        "pegged_to": "USD",
-        "peg_type": "single",
-        "pegged_since": "1994-01-01",
-        "peg_rate": 1.0,
-        "peg_band_pct": 0.0,
-        "is_independent": false,
-        "countries": [
-          {
-            "code": "CU",
-            "name": "Cuba",
-            "relationship": "issuing"
-          }
-        ],
-        "note": "Pegged 1:1 to USD. Demonetized January 2021 — effectively withdrawn from circulation but still ISO-listed as active. Treat with caution."
-      },
-      {
         "code": "CUP",
         "numeric": "192",
         "name": "Cuban Peso",
@@ -3349,7 +3275,7 @@
         "minor_units": 2,
         "symbol": "RD$",
         "entity": "Dominican Republic",
-        "central_bank": "Banco Central de la República Dominicana",
+        "central_bank": "Banco Central de la Rep\u00fablica Dominicana",
         "pegged_to": null,
         "peg_type": null,
         "is_independent": true,
@@ -3385,7 +3311,7 @@
         "numeric": "238",
         "name": "Falkland Islands Pound",
         "minor_units": 2,
-        "symbol": "FK£",
+        "symbol": "FK\u00a3",
         "entity": "Falkland Islands",
         "central_bank": "Government of the Falkland Islands",
         "pegged_to": "GBP",
@@ -3408,7 +3334,7 @@
         "numeric": "981",
         "name": "Georgian Lari",
         "minor_units": 2,
-        "symbol": "₾",
+        "symbol": "\u20be",
         "entity": "Georgia",
         "central_bank": "National Bank of Georgia",
         "pegged_to": null,
@@ -3427,7 +3353,7 @@
         "numeric": "292",
         "name": "Gibraltar Pound",
         "minor_units": 2,
-        "symbol": "£",
+        "symbol": "\u00a3",
         "entity": "Gibraltar",
         "central_bank": "Government of Gibraltar",
         "pegged_to": "GBP",
@@ -3471,7 +3397,7 @@
         "minor_units": 2,
         "symbol": "G",
         "entity": "Haiti",
-        "central_bank": "Banque de la République d'Haïti",
+        "central_bank": "Banque de la R\u00e9publique d'Ha\u00efti",
         "pegged_to": null,
         "peg_type": null,
         "is_independent": true,
@@ -3507,7 +3433,7 @@
         "numeric": "116",
         "name": "Cambodian Riel",
         "minor_units": 2,
-        "symbol": "៛",
+        "symbol": "\u17db",
         "entity": "Cambodia",
         "central_bank": "National Bank of Cambodia",
         "pegged_to": null,
@@ -3526,7 +3452,7 @@
         "numeric": "408",
         "name": "North Korean Won",
         "minor_units": 2,
-        "symbol": "₩",
+        "symbol": "\u20a9",
         "entity": "North Korea",
         "central_bank": "Central Bank of the Democratic People's Republic of Korea",
         "pegged_to": null,
@@ -3545,7 +3471,7 @@
         "numeric": "418",
         "name": "Lao Kip",
         "minor_units": 2,
-        "symbol": "₭",
+        "symbol": "\u20ad",
         "entity": "Laos",
         "central_bank": "Bank of the Lao P.D.R.",
         "pegged_to": null,
@@ -3581,9 +3507,9 @@
       {
         "code": "MNT",
         "numeric": "496",
-        "name": "Mongolian Tögrög",
+        "name": "Mongolian T\u00f6gr\u00f6g",
         "minor_units": 2,
-        "symbol": "₮",
+        "symbol": "\u20ae",
         "entity": "Mongolia",
         "central_bank": "Bank of Mongolia",
         "pegged_to": null,
@@ -3644,7 +3570,7 @@
         "numeric": "524",
         "name": "Nepalese Rupee",
         "minor_units": 2,
-        "symbol": "₨",
+        "symbol": "\u20a8",
         "entity": "Nepal",
         "central_bank": "Nepal Rastra Bank",
         "pegged_to": "INR",
@@ -3705,7 +3631,7 @@
         "numeric": "654",
         "name": "Saint Helena Pound",
         "minor_units": 2,
-        "symbol": "£",
+        "symbol": "\u00a3",
         "entity": "Saint Helena, Ascension and Tristan da Cunha",
         "central_bank": "Government of Saint Helena",
         "pegged_to": "GBP",
@@ -3726,9 +3652,9 @@
       {
         "code": "SVC",
         "numeric": "222",
-        "name": "Salvadoran Colón",
+        "name": "Salvadoran Col\u00f3n",
         "minor_units": 2,
-        "symbol": "₡",
+        "symbol": "\u20a1",
         "entity": "El Salvador",
         "central_bank": "Banco Central de Reserva de El Salvador",
         "pegged_to": "USD",
@@ -3744,12 +3670,12 @@
             "relationship": "issuing"
           }
         ],
-        "note": "Effectively withdrawn — El Salvador dollarized to USD in 2001. ISO 4217 continues to list as active. Treat with caution."
+        "note": "Effectively withdrawn \u2014 El Salvador dollarized to USD in 2001. ISO 4217 continues to list as active. Treat with caution."
       },
       {
         "code": "TOP",
         "numeric": "776",
-        "name": "Tongan Paʻanga",
+        "name": "Tongan Pa\u02bbanga",
         "minor_units": 2,
         "symbol": "T$",
         "entity": "Tonga",
@@ -3895,7 +3821,7 @@
         "numeric": "300",
         "name": "Greek Drachma",
         "minor_units": 0,
-        "symbol": "Δρχ",
+        "symbol": "\u0394\u03c1\u03c7",
         "entity": "Greece",
         "withdrawn_date": "2001-01-01",
         "replaced_by": "EUR",
@@ -3906,7 +3832,7 @@
         "numeric": "372",
         "name": "Irish Pound",
         "minor_units": 2,
-        "symbol": "£",
+        "symbol": "\u00a3",
         "entity": "Ireland",
         "withdrawn_date": "1999-01-01",
         "replaced_by": "EUR",
@@ -3917,7 +3843,7 @@
         "numeric": "380",
         "name": "Italian Lira",
         "minor_units": 0,
-        "symbol": "₤",
+        "symbol": "\u20a4",
         "entity": "Italy",
         "withdrawn_date": "1999-01-01",
         "replaced_by": "EUR",
@@ -3939,7 +3865,7 @@
         "numeric": "528",
         "name": "Dutch Guilder",
         "minor_units": 2,
-        "symbol": "ƒ",
+        "symbol": "\u0192",
         "entity": "Netherlands",
         "withdrawn_date": "1999-01-01",
         "replaced_by": "EUR",
@@ -4016,7 +3942,7 @@
         "numeric": "196",
         "name": "Cypriot Pound",
         "minor_units": 2,
-        "symbol": "£",
+        "symbol": "\u00a3",
         "entity": "Cyprus",
         "withdrawn_date": "2008-01-01",
         "replaced_by": "EUR",
@@ -4099,7 +4025,7 @@
         "withdrawn_date": "1986-02-28",
         "replaced_by": "BRC",
         "conversion_rate": 1000.0,
-        "note": "Revalued at 1000:1 into the Cruzado (BRC) on 1986-02-28. Part of the Brazilian currency chain: BRB → BRC → BRN → BRE → BRR → BRL."
+        "note": "Revalued at 1000:1 into the Cruzado (BRC) on 1986-02-28. Part of the Brazilian currency chain: BRB \u2192 BRC \u2192 BRN \u2192 BRE \u2192 BRR \u2192 BRL."
       },
       {
         "code": "BRC",
@@ -4159,7 +4085,7 @@
         "withdrawn_date": "1989-12-31",
         "replaced_by": "YUN",
         "conversion_rate": 10000.0,
-        "note": "Revalued at 10000:1 into the Convertible Dinar (YUN) on 1990-01-01. Part of the Yugoslav currency chain: YUD → YUN → YUR → YUO → YUG → YUM → CSD → RSD."
+        "note": "Revalued at 10000:1 into the Convertible Dinar (YUN) on 1990-01-01. Part of the Yugoslav currency chain: YUD \u2192 YUN \u2192 YUR \u2192 YUO \u2192 YUG \u2192 YUM \u2192 CSD \u2192 RSD."
       },
       {
         "code": "YUN",
@@ -4231,7 +4157,7 @@
         "withdrawn_date": "1990-09-24",
         "replaced_by": "AON",
         "conversion_rate": 1.0,
-        "note": "Revalued at 1:1 into the Novo Kwanza (AON) on 1990-09-25. The 1:1 rate reflects denomination without value change. Part of the Angolan currency chain: AOK → AON → AOR → AOA."
+        "note": "Revalued at 1:1 into the Novo Kwanza (AON) on 1990-09-25. The 1:1 rate reflects denomination without value change. Part of the Angolan currency chain: AOK \u2192 AON \u2192 AOR \u2192 AOA."
       },
       {
         "code": "AON",
@@ -4262,19 +4188,19 @@
         "numeric": "100",
         "name": "Bulgarian Lev (1962)",
         "minor_units": 0,
-        "symbol": "лв",
+        "symbol": "\u043b\u0432",
         "entity": "Bulgaria",
         "withdrawn_date": "1997-07-04",
         "replaced_by": "BGK",
         "conversion_rate": 1000.0,
-        "note": "Revalued at 1000:1 into the Lev (BGK) on 1997-07-05. Part of the Bulgarian currency chain: BGJ → BGK → BGL → BGN."
+        "note": "Revalued at 1000:1 into the Lev (BGK) on 1997-07-05. Part of the Bulgarian currency chain: BGJ \u2192 BGK \u2192 BGL \u2192 BGN."
       },
       {
         "code": "BGK",
         "numeric": "100",
         "name": "Bulgarian Lev (1997)",
         "minor_units": 0,
-        "symbol": "лв",
+        "symbol": "\u043b\u0432",
         "entity": "Bulgaria",
         "withdrawn_date": "1999-07-04",
         "replaced_by": "BGL",
@@ -4286,7 +4212,7 @@
         "numeric": "100",
         "name": "Bulgarian Lev (1999)",
         "minor_units": 2,
-        "symbol": "лв",
+        "symbol": "\u043b\u0432",
         "entity": "Bulgaria",
         "withdrawn_date": "1999-12-31",
         "replaced_by": "BGN",
@@ -4298,19 +4224,19 @@
         "numeric": "200",
         "name": "Czechoslovak Koruna",
         "minor_units": 2,
-        "symbol": "Kčs",
+        "symbol": "K\u010ds",
         "entity": "Czechoslovakia",
         "withdrawn_date": "1993-02-07",
         "replaced_by": "CZK",
         "conversion_rate": 1.0,
-        "note": "Replaced at 1:1 by the Czech Koruna (CZK) and Slovak Koruna (SKK) on 1993-02-08 after the dissolution of Czechoslovakia. Part of the chain: CSK → CSJ → CZK/SKK."
+        "note": "Replaced at 1:1 by the Czech Koruna (CZK) and Slovak Koruna (SKK) on 1993-02-08 after the dissolution of Czechoslovakia. Part of the chain: CSK \u2192 CSJ \u2192 CZK/SKK."
       },
       {
         "code": "CSJ",
         "numeric": "203",
         "name": "Czechoslovak Koruna (1993)",
         "minor_units": 2,
-        "symbol": "Kčs",
+        "symbol": "K\u010ds",
         "entity": "Czechoslovakia",
         "withdrawn_date": "1993-02-07",
         "replaced_by": "CZK",
@@ -4327,7 +4253,7 @@
         "withdrawn_date": "1983-05-31",
         "replaced_by": "ARP",
         "conversion_rate": 10000.0,
-        "note": "Revalued at 10000:1 into the Peso Argentino (ARP) on 1983-06-01. Part of the Argentine currency chain: ARL → ARP → ARA → ARS."
+        "note": "Revalued at 10000:1 into the Peso Argentino (ARP) on 1983-06-01. Part of the Argentine currency chain: ARL \u2192 ARP \u2192 ARA \u2192 ARS."
       },
       {
         "code": "ARP",
@@ -4346,7 +4272,7 @@
         "numeric": "032",
         "name": "Argentine Austral",
         "minor_units": 2,
-        "symbol": "₳",
+        "symbol": "\u20b3",
         "entity": "Argentina",
         "withdrawn_date": "1991-12-31",
         "replaced_by": "ARS",
@@ -4423,7 +4349,7 @@
         "withdrawn_date": "1999-12-31",
         "replaced_by": "BYR",
         "conversion_rate": 1000.0,
-        "note": "Revalued at 1000:1 into the Belarusian Ruble (BYR) on 2000-01-01. Part of the Belarusian currency chain: BYB → BYR → BYN."
+        "note": "Revalued at 1000:1 into the Belarusian Ruble (BYR) on 2000-01-01. Part of the Belarusian currency chain: BYB \u2192 BYR \u2192 BYN."
       },
       {
         "code": "BYR",
@@ -4495,7 +4421,7 @@
         "withdrawn_date": "1985-01-31",
         "replaced_by": "PEI",
         "conversion_rate": 1000.0,
-        "note": "Revalued at 1000:1 into the Inti (PEI) on 1985-02-01. Part of the Peruvian currency chain: PEH → PEI → PEN."
+        "note": "Revalued at 1000:1 into the Inti (PEI) on 1985-02-01. Part of the Peruvian currency chain: PEH \u2192 PEI \u2192 PEN."
       },
       {
         "code": "PEI",
@@ -4524,14 +4450,14 @@
       {
         "code": "NIC",
         "numeric": "558",
-        "name": "Nicaraguan Córdoba (1988)",
+        "name": "Nicaraguan C\u00f3rdoba (1988)",
         "minor_units": 2,
         "symbol": "C$",
         "entity": "Nicaragua",
         "withdrawn_date": "1991-04-30",
         "replaced_by": "NIO",
         "conversion_rate": 5000000.0,
-        "note": "Revalued at 5000000:1 into the Córdoba Oro (NIO) on 1991-05-01. NIO remains Nicaragua's current currency."
+        "note": "Revalued at 5000000:1 into the C\u00f3rdoba Oro (NIO) on 1991-05-01. NIO remains Nicaragua's current currency."
       },
       {
         "code": "MXP",
@@ -4555,7 +4481,7 @@
         "withdrawn_date": "2006-07-31",
         "replaced_by": "ZWN",
         "conversion_rate": 1000.0,
-        "note": "Revalued at 1000:1 into the Zimbabwean Dollar (ZWN) on 2006-08-01. Part of the Zimbabwe currency chain: ZWD → ZWN → ZWR → ZWL → multi-currency → ZWG."
+        "note": "Revalued at 1000:1 into the Zimbabwean Dollar (ZWN) on 2006-08-01. Part of the Zimbabwe currency chain: ZWD \u2192 ZWN \u2192 ZWR \u2192 ZWL \u2192 multi-currency \u2192 ZWG."
       },
       {
         "code": "ZWN",
@@ -4591,7 +4517,7 @@
         "withdrawn_date": "2009-04-11",
         "replaced_by": "USD",
         "conversion_rate": 1.0,
-        "note": "Suspended on 2009-04-12 when Zimbabwe adopted a multi-currency system. No meaningful fixed conversion rate — rate=1.0 is a placeholder indicating the chaotic transition. USD was the primary currency adopted."
+        "note": "Suspended on 2009-04-12 when Zimbabwe adopted a multi-currency system. No meaningful fixed conversion rate \u2014 rate=1.0 is a placeholder indicating the chaotic transition. USD was the primary currency adopted."
       },
       {
         "code": "ZWC",
@@ -4615,7 +4541,7 @@
         "withdrawn_date": "1993-10-31",
         "replaced_by": "ZRN",
         "conversion_rate": 3000000.0,
-        "note": "Revalued at 3000000:1 into the New Zaire (ZRN) on 1993-11-01. Part of the Zairean currency chain: ZRZ → ZRN → CDF."
+        "note": "Revalued at 3000000:1 into the New Zaire (ZRN) on 1993-11-01. Part of the Zairean currency chain: ZRZ \u2192 ZRN \u2192 CDF."
       },
       {
         "code": "ZRN",
@@ -4670,7 +4596,7 @@
         "numeric": "418",
         "name": "Lao Kip (old)",
         "minor_units": 0,
-        "symbol": "₭",
+        "symbol": "\u20ad",
         "entity": "Laos",
         "withdrawn_date": "1979-12-31",
         "replaced_by": "LAK",
@@ -4711,14 +4637,14 @@
         "withdrawn_date": "2002-01-01",
         "replaced_by": "USD",
         "conversion_rate": 1.0,
-        "note": "Replaced by the US Dollar on 2002-01-01 after East Timor's independence. No fixed conversion rate — USD was adopted as the transitional currency."
+        "note": "Replaced by the US Dollar on 2002-01-01 after East Timor's independence. No fixed conversion rate \u2014 USD was adopted as the transitional currency."
       },
       {
         "code": "VNC",
         "numeric": "704",
         "name": "Vietnamese Dong (old)",
         "minor_units": 0,
-        "symbol": "₫",
+        "symbol": "\u20ab",
         "entity": "Vietnam",
         "withdrawn_date": "1978-05-02",
         "replaced_by": "VND",
@@ -4802,7 +4728,7 @@
         "numeric": "288",
         "name": "Ghanaian Cedi (old)",
         "minor_units": 2,
-        "symbol": "GH₵",
+        "symbol": "GH\u20b5",
         "entity": "Ghana",
         "withdrawn_date": "2007-06-30",
         "replaced_by": "GHS",
@@ -4814,7 +4740,7 @@
         "numeric": "939",
         "name": "Ghanaian Cedi (transitional)",
         "minor_units": 2,
-        "symbol": "GH₵",
+        "symbol": "GH\u20b5",
         "entity": "Ghana",
         "withdrawn_date": "2007-06-30",
         "replaced_by": "GHS",
@@ -4934,7 +4860,7 @@
         "numeric": "470",
         "name": "Maltese Pound",
         "minor_units": 0,
-        "symbol": "£M",
+        "symbol": "\u00a3M",
         "entity": "Malta",
         "withdrawn_date": "1972-05-30",
         "replaced_by": "MTL",
@@ -5011,7 +4937,7 @@
         "withdrawn_date": "1980-04-17",
         "replaced_by": "ZWD",
         "conversion_rate": 1.0,
-        "note": "Replaced at 1:1 by the Zimbabwean Dollar (ZWD) on 1980-04-18 when Rhodesia became Zimbabwe. Also listed under code ZWC in some ISO editions. Same entity as ZWD/ZWC — Rhodesia became Zimbabwe on 1980-04-18."
+        "note": "Replaced at 1:1 by the Zimbabwean Dollar (ZWD) on 1980-04-18 when Rhodesia became Zimbabwe. Also listed under code ZWC in some ISO editions. Same entity as ZWD/ZWC \u2014 Rhodesia became Zimbabwe on 1980-04-18."
       },
       {
         "code": "SDD",
@@ -5064,10 +4990,10 @@
       {
         "code": "STD",
         "numeric": "678",
-        "name": "São Tomé and Príncipe Dobra (old)",
+        "name": "S\u00e3o Tom\u00e9 and Pr\u00edncipe Dobra (old)",
         "minor_units": 2,
         "symbol": "Db",
-        "entity": "São Tomé and Príncipe",
+        "entity": "S\u00e3o Tom\u00e9 and Pr\u00edncipe",
         "withdrawn_date": "2017-12-31",
         "replaced_by": "STN",
         "conversion_rate": 1000.0,
@@ -5083,7 +5009,7 @@
         "withdrawn_date": "1991-12-25",
         "replaced_by": "RUR",
         "conversion_rate": 1.0,
-        "note": "Replaced at 1:1 by the Russian Ruble (RUR) on 1991-12-26 after the dissolution of the Soviet Union. Each former Soviet republic later issued its own transitional currency. Part of the Soviet/Russian ruble chain: SUR → RUR → RUB."
+        "note": "Replaced at 1:1 by the Russian Ruble (RUR) on 1991-12-26 after the dissolution of the Soviet Union. Each former Soviet republic later issued its own transitional currency. Part of the Soviet/Russian ruble chain: SUR \u2192 RUR \u2192 RUB."
       },
       {
         "code": "UAK",
@@ -5148,26 +5074,26 @@
       {
         "code": "VEB",
         "numeric": "862",
-        "name": "Venezuelan Bolívar (old)",
+        "name": "Venezuelan Bol\u00edvar (old)",
         "minor_units": 2,
         "symbol": "Bs",
         "entity": "Venezuela",
         "withdrawn_date": "2007-12-31",
         "replaced_by": "VEF",
         "conversion_rate": 1000.0,
-        "note": "Revalued at 1000:1 into the Venezuelan Bolívar Fuerte (VEF) on 2008-01-01."
+        "note": "Revalued at 1000:1 into the Venezuelan Bol\u00edvar Fuerte (VEF) on 2008-01-01."
       },
       {
         "code": "VEF",
         "numeric": "937",
-        "name": "Venezuelan Bolívar Fuerte",
+        "name": "Venezuelan Bol\u00edvar Fuerte",
         "minor_units": 2,
         "symbol": "Bs.F",
         "entity": "Venezuela",
         "withdrawn_date": "2018-08-19",
         "replaced_by": "VES",
         "conversion_rate": 100000.0,
-        "note": "Revalued at 100000:1 into the Venezuelan Bolívar Soberano (VES) on 2018-08-20."
+        "note": "Revalued at 100000:1 into the Venezuelan Bol\u00edvar Soberano (VES) on 2018-08-20."
       },
       {
         "code": "ZAL",
@@ -5210,7 +5136,7 @@
         "numeric": "004",
         "name": "Afghan Afghani (old)",
         "minor_units": 2,
-        "symbol": "؋",
+        "symbol": "\u060b",
         "entity": "Afghanistan",
         "withdrawn_date": "2003-01-01",
         "replaced_by": "AFN",
@@ -5234,7 +5160,7 @@
         "numeric": "031",
         "name": "Azerbaijani Manat (old)",
         "minor_units": 2,
-        "symbol": "₼",
+        "symbol": "\u20bc",
         "entity": "Azerbaijan",
         "withdrawn_date": "2006-12-31",
         "replaced_by": "AZN",
@@ -5292,14 +5218,14 @@
       {
         "code": "ISJ",
         "numeric": "352",
-        "name": "Icelandic Króna (old)",
+        "name": "Icelandic Kr\u00f3na (old)",
         "minor_units": 2,
         "symbol": "kr",
         "entity": "Iceland",
         "withdrawn_date": "1980-12-31",
         "replaced_by": "ISK",
         "conversion_rate": 1.0,
-        "note": "Replaced at 1:1 by the Icelandic Króna (ISK) on 1981-01-01. ISK remains Iceland's current currency."
+        "note": "Replaced at 1:1 by the Icelandic Kr\u00f3na (ISK) on 1981-01-01. ISK remains Iceland's current currency."
       },
       {
         "code": "LSM",
@@ -5316,7 +5242,7 @@
       {
         "code": "MCF",
         "numeric": "250",
-        "name": "Monégasque Franc",
+        "name": "Mon\u00e9gasque Franc",
         "minor_units": 2,
         "symbol": "F",
         "entity": "France",
@@ -5342,7 +5268,7 @@
         "numeric": "380",
         "name": "San Marinese Lira",
         "minor_units": 0,
-        "symbol": "₤",
+        "symbol": "\u20a4",
         "entity": "Italy",
         "withdrawn_date": "1999-01-01",
         "replaced_by": "EUR",
@@ -5354,7 +5280,7 @@
         "numeric": "380",
         "name": "Vatican Lira",
         "minor_units": 0,
-        "symbol": "₤",
+        "symbol": "\u20a4",
         "entity": "Italy",
         "withdrawn_date": "1999-01-01",
         "replaced_by": "EUR",
@@ -5371,7 +5297,7 @@
         "withdrawn_date": "1969-12-31",
         "replaced_by": "ARL",
         "conversion_rate": 100.0,
-        "note": "Revalued at 100:1 into the Peso Ley (ARL) on 1970-01-01. Predecessor of the Argentine currency chain: ARM → ARL → ARP → ARA → ARS."
+        "note": "Revalued at 100:1 into the Peso Ley (ARL) on 1970-01-01. Predecessor of the Argentine currency chain: ARM \u2192 ARL \u2192 ARP \u2192 ARA \u2192 ARS."
       },
       {
         "code": "XEU",
@@ -5429,7 +5355,7 @@
         "code": "BTC",
         "name": "Bitcoin",
         "minor_units": 8,
-        "symbol": "₿",
+        "symbol": "\u20bf",
         "type": "cryptocurrency",
         "entity": "Decentralized",
         "introduced": "2009-01-03",
@@ -5440,7 +5366,7 @@
         "code": "ETH",
         "name": "Ethereum",
         "minor_units": 18,
-        "symbol": "Ξ",
+        "symbol": "\u039e",
         "type": "cryptocurrency",
         "entity": "Decentralized",
         "introduced": "2015-07-30",
@@ -5496,7 +5422,7 @@
         "type": "basket",
         "entity": "International Monetary Fund",
         "iso_status": "iso_code",
-        "note": "Genuine ISO 4217 code (numeric 960) for IMF Special Drawing Rights. Basket of USD, EUR, CNY, JPY, GBP. It is in special_purpose because it is a unit of account, not a tradable currency — not because it lacks ISO standing."
+        "note": "Genuine ISO 4217 code (numeric 960) for IMF Special Drawing Rights. Basket of USD, EUR, CNY, JPY, GBP. It is in special_purpose because it is a unit of account, not a tradable currency \u2014 not because it lacks ISO standing."
       },
       {
         "code": "XUA",
@@ -5524,7 +5450,7 @@
         "code": "CNH",
         "name": "Chinese Yuan (Offshore)",
         "minor_units": 2,
-        "symbol": "¥",
+        "symbol": "\u00a5",
         "type": "offshore",
         "entity": "China (offshore market)",
         "iso_status": "market_convention",
@@ -5536,7 +5462,7 @@
         "code": "USDT",
         "name": "Tether USD",
         "minor_units": 6,
-        "symbol": "₮",
+        "symbol": "\u20ae",
         "type": "stablecoin",
         "entity": "Tether Limited",
         "introduced": "2014-10-06",
