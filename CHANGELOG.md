@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.3.2] - 2026-12-14
+### Fixed
+- **Data:** Fixed 108 actions attached to the wrong ISIN (`US4642878049` → `US4642876555`, IWM).
+- **Data:** Fixed date errors for NVDA (record date), MSFT (special dividend and $0.08 dividend), META (announcement date), and GE (reverse split announcement).
+- **Data:** Removed 3 ghost currencies (`ANG`, `CUC`, `USS`) from the ISO 4217 test fixture.
+- **Docs:** Replaced the v1.3.1 README with a 24-section audit-verified rewrite. Removed the warning banner now that the data is corrected.
+
 ## [1.3.1] - 2026-11-16
 ### Added
 - Corpus expanded to 32 positives (from 20) and 17 negatives.

@@ -3,7 +3,7 @@
 [![Validate](https://github.com/slimissa/corporate-actions/actions/workflows/validate.yml/badge.svg)](https://github.com/slimissa/corporate-actions/actions/workflows/validate.yml)
 [![Check Sources](https://github.com/slimissa/corporate-actions/actions/workflows/check-sources.yml/badge.svg)](https://github.com/slimissa/corporate-actions/actions/workflows/check-sources.yml)
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](./LICENSE)
-[![Registry](https://img.shields.io/badge/registry-1.3.1-orange.svg)](./CHANGELOG.md)
+[![Registry](https://img.shields.io/badge/registry-1.3.2-orange.svg)](./CHANGELOG.md)
 [![Actions](https://img.shields.io/badge/actions-2062-green.svg)](./actions.json)
 [![Languages](https://img.shields.io/badge/wrappers-4-purple.svg)](./wrappers/)
 [![Tests](https://img.shields.io/badge/tests-1152-success.svg)](./tests/)
@@ -16,8 +16,6 @@ seven-layer validator guards it.
 > without them is a lookahead bias waiting to happen. Time, impact, and
 > lineage are first-class facts.
 
-> **Read this before you use the data.** This README describes
-> `actions.json` as shipped in v1.3.1, including what is wrong with it.
 > The data has verified defects: 108 rows (the ETF with ticker IWM) sit
 > under another fund's ISIN, and 6 of the 10 hand-curated rows carry a
 > wrong date or a retired ISIN. Every defect, with the row and the
@@ -27,7 +25,7 @@ seven-layer validator guards it.
 
 ---
 
-## Table of contents (v1.3.1)
+## Table of contents (v1.3.2)
 
 1. [At a glance](#1-at-a-glance)
 2. [Why this exists](#2-why-this-exists)
