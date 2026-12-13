@@ -1,0 +1,23 @@
+name: Scheduled Checks
+
+on:
+  schedule:
+    # Daily at 05:41 UTC, matching ISO 3166's cadence
+    - cron: '41 5 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  cargo-audit:
+    name: Rust security audit
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - name: Install cargo-audit
+        run: cargo install cargo-audit --locked
+      - name: Run cargo audit
+        working-directory: wrappers/rust
+        run: cargo audit
