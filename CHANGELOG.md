@@ -1,5 +1,12 @@
 # Changelog
 
+## [Unreleased]
+
+### Security
+- Bumped `serde_json` from 1.0.151 to 1.0.157 in `wrappers/rust/Cargo.lock` to address:
+  - RUSTSEC-2026-0650: stack overflow when parsing `Value` from untrusted input.
+  - RUSTSEC-2026-0649: deserializing `RawValue` from a `Map` skips JSON validation.
+
 ## [1.3.2] - 2026-12-14
 ### Fixed
 - **Data:** Fixed 108 actions attached to the wrong ISIN (`US4642878049` → `US4642876555`, IWM).
